@@ -1,0 +1,25 @@
+tests/v1/kv_connector/unit/test_mooncake_store_layout.py
+  s_2a168c8fc55564::t_d9fb20e3301d2a 261,270,275-278,296,298-394,422,428-429
+vllm/distributed/kv_transfer/kv_connector/v1/mooncake/store/data.py
+  s_2a168c8fc55564::t_f7d3da9cbe6b17 285
+vllm/distributed/kv_transfer/kv_connector/v1/mooncake/store/worker.py
+  s_2a168c8fc55564::t_d903219d8e3aa6 1601,1731-1735,2053-2055,2065,2077-2113,2115-2117,2120,2122,2214,2224
+vllm/distributed/mooncake_store.py
+  s_2a168c8fc55564::t_99f93370ab4632 65-66,69,71-73,78-81,91-92,98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "de2a2f68492cbf610e529a71c4251590392d6e4b",
+  "prompts": {},
+  "sessions": {
+    "s_2a168c8fc55564": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a049-c14e-77a3-864e-5f1356bb2bf7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "宽望 <kuanwang@U-7V5V4YJ1-0301.local>"
+    }
+  }
+}
