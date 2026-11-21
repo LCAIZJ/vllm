@@ -1,0 +1,1449 @@
+tests/compile/test_config.py
+  s_2a168c8fc55564::t_d0a6287472300f 5,13,34,49-55,154,156,158-161,170-204,603-744,773,808-819,828,1099,1583,1597-1598
+docs/features/watermarking.md
+  s_2a168c8fc55564::t_d0a6287472300f 20-30
+rust/src/text/src/lower.rs
+  s_2a168c8fc55564::t_d0a6287472300f 25,76-77,131-132,394-396,399,417-421,483,513,1026,1053,1137,1218-1219,1285,1686-1687,1732-1799,1933,1939
+docker/Dockerfile.s390x
+  s_2a168c8fc55564::t_d0a6287472300f 3,37,161,165-166,173,178-180
+rust/src/chat/src/lib.rs
+  s_2a168c8fc55564::t_d0a6287472300f 80-81,83-84,103-110,114,204-216,368-369,467-468,597
+.buildkite/scripts/rocm/publish.sh
+  s_2a168c8fc55564::t_d0a6287472300f 22-23,38,172-174,177-183
+recipes/models/Qwen/Qwen3-VL-235B-A22B-Instruct.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 332
+recipes/models/XiaomiMiMo/MiMo-V2-Flash.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 114,138
+docs/usage/security.md
+  s_2a168c8fc55564::t_d0a6287472300f 99,103-106,300-308,414
+rust/src/chat/src/multimodal/audio.rs
+  s_2a168c8fc55564::t_d0a6287472300f 265-266,269,273-284,286,292-295,297-302
+rust/src/chat/src/output/default/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 134,689,736-771
+docs/design/fusions.md
+  s_2a168c8fc55564::t_d0a6287472300f 172-176
+docs/deployment/docker.md
+  s_2a168c8fc55564::t_d0a6287472300f 11-35
+rust/src/chat/src/parser/unified.rs
+  s_2a168c8fc55564::t_d0a6287472300f 130-131
+examples/disaggregated/lmcache/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 20-48
+rust/src/server/src/routes/openai/responses/types.rs
+  s_2a168c8fc55564::t_d0a6287472300f 373,386-389,426-428,439-442,555-561,817,904-923
+rust/src/chat/src/request.rs
+  s_2a168c8fc55564::t_d0a6287472300f 600-606,609,1054-1100
+tests/benchmarks/test_custom_dataset_seed.py
+  s_2a168c8fc55564::t_d0a6287472300f 4,6,10-11,16-18,88-178
+tests/distributed/test_eplb_extension_hooks.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-330
+tests/distributed/test_nvlink_fabric.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-199
+docs/benchmarking/sweeps.md
+  s_2a168c8fc55564::t_d0a6287472300f 171,177
+.buildkite/test_areas/models_multimodal.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 40,82,85-99,138,140,209-234
+docker/Dockerfile.zen
+  s_2a168c8fc55564::t_d0a6287472300f 23
+.buildkite/intel_jobs/samplers_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 37
+recipes/models/autotrust/JEV-27B-VL.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 9,16-17,24-25,83-84,98-105,118,148-150,172-212
+recipes/models/moonshotai/Kimi-K2.5.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 266,423-426
+rust/src/server/src/middleware/metrics.rs
+  s_2a168c8fc55564::t_d0a6287472300f 12-13,60-61,64-75,77-82,84-87,89-96,98-104,106-107
+docker/versions.json
+  s_2a168c8fc55564::t_d0a6287472300f 8
+.buildkite/test_areas/plugins.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7-46,69
+rust/src/mock-engine/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 6-7
+AGENTS.md
+  s_2a168c8fc55564::t_d0a6287472300f 31,56
+rust/src/bench/src/backends/pooling.rs
+  s_2a168c8fc55564::t_d0a6287472300f 83-91,97-105,134,137-138,147,150-151,295-297
+tests/compile/passes/test_rocm_aiter_qk_norm_rope_kvcache_fusion.py
+  s_2a168c8fc55564::t_d0a6287472300f 4,23,170-173,267,498-502,511-514,622-623,625-627,630-635,661-663,665,691-734,741,751-752,792-856,874-881,893,911,1089-1090
+requirements/cpu.txt
+  s_2a168c8fc55564::t_d0a6287472300f 18-19
+benchmarks/kernels/cpu/benchmark_cpu_topk_topp.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-409
+.buildkite/scripts/hardware_ci/run-cpu-test-arm.sh
+  s_2a168c8fc55564::t_d0a6287472300f 30-44,56-65,70,74-80,86-87,109-111,150-151,153-155
+benchmarks/benchmark_serving_structured_output.py
+  s_2a168c8fc55564::t_d0a6287472300f 65,95
+.buildkite/amd-disagg/cluster.sh
+  s_2a168c8fc55564::t_d0a6287472300f 46-47,159,161-162,171
+csrc/rocm/rdna_decode_attn.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-1350
+rust/src/bench/src/cli.rs
+  s_2a168c8fc55564::t_d0a6287472300f 444-446,647-648
+csrc/torch_bindings.cpp
+  s_2a168c8fc55564::t_d0a6287472300f 413-418,526-527,620-655,702,914,971-978
+rust/src/parser/Cargo.toml
+  s_2a168c8fc55564::t_d0a6287472300f 14-15
+examples/features/speculative_decoding/spec_decode_offline.py
+  s_2a168c8fc55564::t_d0a6287472300f 70
+docs/training/weight_transfer/ipc.md
+  s_2a168c8fc55564::t_d0a6287472300f 77,82,91-93,126-129,138-147
+recipes/models/thinkingmachines/Inkling-2-Mini.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 1-173
+rust/src/parser/src/tool/arguments.rs
+  s_2a168c8fc55564::t_d0a6287472300f 241-250
+docs/deployment/frameworks/nebius.md
+  s_2a168c8fc55564::t_d0a6287472300f 36
+csrc/fs_io.cpp
+  s_2a168c8fc55564::t_d0a6287472300f 36-43,45-48,52,68,86-87,216-217,252,260-262,268,275-282,290,377,379-381
+docs/features/quantization/b12x.md
+  s_2a168c8fc55564::t_d0a6287472300f 3-4
+examples/generate/trace_replay_offline.py
+  s_2a168c8fc55564::t_d0a6287472300f 170-171
+recipes/models/inclusionAI/Ling-3.0-tiny.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 119,125
+.buildkite/test_areas/basic_correctness.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 67,69
+rust/src/parser/src/reasoning/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 27-28,43-44
+rust/src/server/examples/external_engine_openai_qwen.rs
+  s_2a168c8fc55564::t_d0a6287472300f 71,74,93,95,110
+rust/src/server/src/routes/generative_scoring.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-266
+tests/compile/passes/test_mla_rope_kvcache_cat_fusion.py
+  s_2a168c8fc55564::t_d0a6287472300f 152
+tests/distributed/test_eplb_fused_moe_layer.py
+  s_2a168c8fc55564::t_d0a6287472300f 25
+docs/getting_started/installation/cpu.md
+  s_2a168c8fc55564::t_d0a6287472300f 152
+.buildkite/test_areas/expert_parallelism.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 16-18,23,37-39,76,92
+csrc/rocm/skinny_gemms_int4_n7.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-7
+rust/src/engine-core-client/src/protocol/sampling_mask.rs
+  s_2a168c8fc55564::t_d0a6287472300f 24-26,28-29,31,85-95,161,236
+rust/src/server/src/routes/inference/generate/types.rs
+  s_2a168c8fc55564::t_d0a6287472300f 16,20-22,28,36,38-39,41-43,45-50,77-79,81-83,100,104,106-107,111-121,129-134,150-152,169,175,195,208-222,225-226
+.github/CODEOWNERS
+  s_2a168c8fc55564::t_d0a6287472300f 33,105-106,193-194
+tests/v1/kv_connector/unit/test_mooncake_store_layout.py
+  s_2a168c8fc55564::t_5d23d51f5d0f14 25,41,44,310-317,320,335-338,432-475
+rust/src/shm-object-storage/src/ring_buffer.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-552
+docs/serving/online_serving/derenderer.md
+  s_2a168c8fc55564::t_d0a6287472300f 93,95
+tests/benchmarks/test_forward_cli.py
+  s_2a168c8fc55564::t_d0a6287472300f 14,26-27,507-510,599,614-634,642-643,646,652
+tests/distributed/test_symm_mem_allreduce.py
+  s_2a168c8fc55564::t_d0a6287472300f 7,18,20-22,39-63
+rust/src/engine-core-client/src/metrics.rs
+  s_2a168c8fc55564::t_d0a6287472300f 107-108,298-303,407-409,427-438,535-536,564,713-715,787,792
+tests/entrypoints/openai/chat_completion/test_chat.py
+  s_2a168c8fc55564::t_d0a6287472300f 17,342-343,397-408,442-450,804,808
+csrc/rocm/rdna_attn_launch.h
+  s_2a168c8fc55564::t_d0a6287472300f 1-74
+rust/src/parser/src/output_grammar/test_utils.rs
+  s_2a168c8fc55564::t_d0a6287472300f 9-11,131-135,560-561,579-580,626-627
+rust/src/chat/src/multimodal/tensor.rs
+  s_2a168c8fc55564::t_d0a6287472300f 194-196,202-209,422-430
+tests/entrypoints/multimodal/openai/chat_completion/test_chat_completion_with_mixed_image_embeds.py
+  s_2a168c8fc55564::t_d0a6287472300f 85
+rust/src/parser/src/reasoning/mistral.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-221
+tests/distributed/test_eplb_spec_decode.py
+  s_2a168c8fc55564::t_d0a6287472300f 12,14,76-78,85,87,92-94,96-99,101-102,104-143,145-147,149-150,153-155,157-177,179,181-182,184,187-202,204-206,231,234,236
+csrc/moe/topk_softmax_kernels.cu
+  s_2a168c8fc55564::t_d0a6287472300f 90-91,145-146,192,202,278-358,360,562-588,749-757,760
+csrc/gdn/fused_gdn_decode_kernel.cu
+  s_2a168c8fc55564::t_d0a6287472300f 8,16,72-79,98-104,492-515,579-581,690-694
+csrc/rocm/rdna_decode_batch_configs.h
+  s_2a168c8fc55564::t_d0a6287472300f 1-687
+.buildkite/intel_jobs/lora_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 27,148-165,193-196,203-207
+cmake/external_projects/deepgemm.cmake
+  s_2a168c8fc55564::t_d0a6287472300f 40-46,48
+.buildkite/scripts/push-nightly-builds-cpu.sh
+  s_2a168c8fc55564::t_d0a6287472300f 7-8,45,60-63
+csrc/rocm/rdna_attn_common.cuh
+  s_2a168c8fc55564::t_d0a6287472300f 1-84
+docs/features/quantization/quark.md
+  s_2a168c8fc55564::t_d0a6287472300f 26-38,326
+docs/training/async_rl.md
+  s_2a168c8fc55564::t_d0a6287472300f 54-55
+rust/src/chat/src/output/structured.rs
+  s_2a168c8fc55564::t_d0a6287472300f 317
+.buildkite/test_areas/engine.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 85-101,192-193,215-216,228,253-257,263-361,363,371-373,407
+rust/src/chat/src/parser/reasoning/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 18,24
+recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 8,205-206,386,1281-1407,1530-1622,1624,1627-1628,1630-1639,1643-1644,1647,1650-1651,1654,1656-1662,1666-1679,1682,1684-1685,1687-1694,1701-1704,1706-1710,1715-1720,1722-1798,1849-1929,2090-2094,2332-2334,2340,2342-2343,2347-2349,2351-2353,2367-2377,2385,2405,2465
+rust/src/chat/tests/grammar_replay.py
+  s_2a168c8fc55564::t_d0a6287472300f 12
+csrc/cpu/torch_bindings.cpp
+  s_2a168c8fc55564::t_d0a6287472300f 7-9,429-435,1156-1166
+csrc/quantization/w8a8/cutlass/scaled_mm_c2x.cu
+  s_2a168c8fc55564::t_d0a6287472300f 191-195,200,207
+docs/getting_started/installation/gpu.rocm.inc.md
+  s_2a168c8fc55564::t_d0a6287472300f 13,32,34,38,41,45,240,440
+benchmarks/kernels/benchmark_rdna_hybrid_w4a16_gemm.py
+  s_2a168c8fc55564::t_d0a6287472300f 19,92,128,138-141,152,211-215
+rust/src/llm/tests/generate.rs
+  s_2a168c8fc55564::t_d0a6287472300f 21,37,437-444,450-452,455-462,609,779-947,1112-1117,1128-1129
+.agents/skills/review-vllm-security/references/failure-modes/sensitive-output.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-30
+rust/src/text/src/backend/hf/model_files.rs
+  s_2a168c8fc55564::t_d0a6287472300f 26-27,48-57,73-75,126,138,140,147,154-156,169,252-256,284-285,325-331,333,407,410-411,413,450-452,455-459,547,635-662,687,751,777,837,891-967
+tests/compile/fullgraph/test_basic_correctness.py
+  s_2a168c8fc55564::t_d0a6287472300f 15
+rust/src/chat/tests/chat.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1654
+tests/basic_correctness/cpu_offload/test_cpu_offload.py
+  s_2a168c8fc55564::t_d0a6287472300f 7,45-66,117-124,126-128,143-144,152,173-239,243-285
+rust/src/shm-object-storage/src/object_storage.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-472
+rust/src/server/src/routes/generative_scoring/types.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-70
+.buildkite/intel_jobs/entrypoints_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 53-71,105,137-140,155,157-158,160-164,169-172,181-182
+tests/config/test_model_arch_config.py
+  s_2a168c8fc55564::t_d0a6287472300f 51-53,56,58-61,518-519,524
+tests/distributed/test_sharded_rdt_plan.py
+  s_2a168c8fc55564::t_d0a6287472300f 12-22,28-31,37-39,47,50,53-55,57-59,67-73,83-109,162-164,185,452-458,611-624,1178-1225,1598-1602,1631-1632,1636,1642,1727-1735,1789-1792,1794,1798,1805-1824,1866,1871-3024
+rust/src/parser/src/reasoning/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 28,49
+requirements/rocm.txt
+  s_2a168c8fc55564::t_d0a6287472300f 31
+rust/src/server/src/utils.rs
+  s_2a168c8fc55564::t_d0a6287472300f 5-7,10,15,17,20,65-107,223-231,233-253,275,343-394
+.buildkite/test_areas/models_basic.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 92-93,114-115,137,140,150-151,155-156,169,172,181-182,240,246-248,253,268,275-283,305-308,315,377,405-408,447,458,464,482,492,496,528-551,555,571,581,601,608,654,669-674,677-695,697-716
+rust/src/engine-core-client/src/client.rs
+  s_2a168c8fc55564::t_d0a6287472300f 331,438-444,516,590-606,790-793,795-799,801,804,808,1214,1229-1235
+recipes/models/MiniMaxAI/MiniMax-M3.1-Flash.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,19,102,117,128,142,150,166,173,204,214-216,277,287-289,302,306,413,422-425,430,438-444,452,458-460,462-466,468-476,478,482-484,487,490-491,497,514-516,530-534,541-542,554,566,571,573,577,581,587,591,593,601-605,608-610,617,624,626-628,630-634,636-647,649,651,655-660,666,684-692,697-704,707-708,1440-1480,1487-1489,1495-1504,1507-1512,1515-1516,1518-1522,1524,1526-1529,1534,1537,1541-1575,1578,1598,1718,1769-1810,1831-1834,1863-1864
+rust/src/chat/src/multimodal.rs
+  s_2a168c8fc55564::t_d0a6287472300f 26,29,73,91,104,320-329,337,344-347,355,357-404,448,491-505,829-833,859-862,867,882-886,924-979,1059-1065,1073,1075,1104-1105,1118-1126,1241-1242,1318,1453-1454,1463,1508-1574,1677-1687,1701-1706,1732-1802,1851-1906,1927,1938,1977,2193-2197,2302,2305-2322,2324-2330,2365-2366,2368,2378-2384,2415-2716
+rust/src/mock-engine/src/engine.rs
+  s_2a168c8fc55564::t_d0a6287472300f 17,24,62-104,186-190,232-252,254,260-263,281-283,288-289
+tests/compile/fusions_e2e/test_tp1_quant.py
+  s_2a168c8fc55564::t_d0a6287472300f 230,249,311-312
+examples/rl/rlhf_nccl_fsdp_ep.py
+  s_2a168c8fc55564::t_d0a6287472300f 184
+.agents/skills/add-cli-arg/SKILL.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-108
+tests/distributed/test_weight_transfer.py
+  s_2a168c8fc55564::t_d0a6287472300f 184,195,205,215,225,323,387-388,399,669,1205-1314,1793-1851,2508-2546,2929
+examples/rl/rlhf_async_new_apis.py
+  s_2a168c8fc55564::t_d0a6287472300f 186,299
+requirements/kv_connectors.txt
+  s_2a168c8fc55564::t_d0a6287472300f 1,8
+.github/workflows/scripts/test_run_ci_command.py
+  s_2a168c8fc55564::t_d0a6287472300f 1700,1725-1727,1735,1743-1768,1773,1775,1788,1790,1805,1807,1815,1852,1856-1871,1877
+recipes/models/ricursiveAI/Ripple-65B-Preview.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 8,14-15,17-18,22,48-55,76-85,100-122
+docs/community/reviewers.md
+  s_2a168c8fc55564::t_d0a6287472300f 32
+rust/src/cmd/src/main.rs
+  s_2a168c8fc55564::t_d0a6287472300f 9,99,211-224,226
+csrc/quantization/activation_kernels.cu
+  s_2a168c8fc55564::t_d0a6287472300f 279,288-289,512-521,620,661-689
+.buildkite/amd-disagg/models.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 12,25,28,62,65,139-176
+.agents/skills/review-vllm-security/references/checks-by-change.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-131
+recipes/models/zai-org/GLM-GA.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 154
+requirements/test/nightly-torch.txt
+  s_2a168c8fc55564::t_d0a6287472300f 32
+rust/src/cmd/src/cli/model.rs
+  s_2a168c8fc55564::t_d0a6287472300f 5-9,13,55-109,135-138,157-160
+rust/src/server/src/routes/inference/generate.rs
+  s_2a168c8fc55564::t_d0a6287472300f 5,18,20,22,24-27,31,33-36,42-45,49-51,56,64-65,68-87,90,93,100-110,112-113,116-125,128-151,153-156,159-169,172-189,191-224,229,234-235,245,247,250-251,254-257,261-268,270-280,289-316,318-373,376,379,388,402,410,421,423,425-433,436-440,447,489,492,507-509,518-520,526,528,536-547,550-586,588,591,606,609,611,620,656,681,688-694,698-699,702-706,712,778-827,829-835,838,849,855-865,867-872,881,899,905-947,951,954,961,970-972,975-978,980,982-987,992-994,998,1000,1006-1009,1020-1042,1049-1061,1065-1070,1089,1091,1100,1103,1108,1134,1136,1165-1166,1170-1171,1176-1179,1188-1198,1203,1240-1241,1262,1265,1269-1271,1275,1293-1296,1324,1338,1340,1344-1357,1360-1381,1401-1402,1440-1441,1478-1482,1507-1510
+csrc/rocm/rdna_prefill_attn.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-933
+csrc/cumem_allocator.cpp
+  s_2a168c8fc55564::t_d0a6287472300f 119-136,384-385,723,725,728-729,731
+docs/design/dbo.md
+  s_2a168c8fc55564::t_d0a6287472300f 5,32,46,62,87-95
+rust/src/server/src/routes/tests/responses.rs
+  s_2a168c8fc55564::t_d0a6287472300f 475-507,1332-1372,1374-1375
+docs/features/preload.md
+  s_2a168c8fc55564::t_d0a6287472300f 9-11,18-19,37-40,50-130,152-156,187-193,206-211,227-323,366-371,373-376,382-384,389-390,395-397,401,445-448,452-459,464,480-484,506-519,534-540,547-560,566-569,612-618
+csrc/rocm/rdna_prefill_configs.h
+  s_2a168c8fc55564::t_d0a6287472300f 1-471
+docs/design/torch_compile.md
+  s_2a168c8fc55564::t_d0a6287472300f 220
+docs/features/tool_calling.md
+  s_2a168c8fc55564::t_d0a6287472300f 88-90,99-100,103,105,168,266,280,287,292,605-606
+.buildkite/intel_jobs/models_multimodal_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 57-60,67-70,103-104,109-112,120-121,123-124,126
+docs/mkdocs/gen_files/generate_quantization_tables.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-883
+recipes/models/tencent/Hy4-preview.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,30,32,66,101-102,207-215
+rust/src/server/src/error.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4-5,24-29,70-73,75-79,111-120,195-215,222,235
+rust/src/server/src/mm_wire.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-46
+benchmarks/fused_kernels/layernorm_rms_benchmarks.py
+  s_2a168c8fc55564::t_d0a6287472300f 23
+benchmarks/kernels/benchmark_machete.py
+  s_2a168c8fc55564::t_d0a6287472300f 59,73
+tests/compile/dynamic_shapes/test_dynamic_shapes_compilation.py
+  s_2a168c8fc55564::t_d0a6287472300f 33
+.buildkite/scripts/push-nightly-builds.sh
+  s_2a168c8fc55564::t_d0a6287472300f 37-39
+tests/entrypoints/openai/chat_completion/test_completion_with_function_calling.py
+  s_2a168c8fc55564::t_d0a6287472300f 341-369
+csrc/rocm/rdna_attn_types.h
+  s_2a168c8fc55564::t_d0a6287472300f 1-16
+recipes/models/Qwen/Qwen3.5-2B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,73,93-94,96
+benchmarks/kernels/utils.py
+  s_2a168c8fc55564::t_d0a6287472300f 13,18
+rust/src/server/src/routes/openai/chat_completions/validate.rs
+  s_2a168c8fc55564::t_d0a6287472300f 133-134,427-454
+docs/design/cuda_graphs.md
+  s_2a168c8fc55564::t_d0a6287472300f 125
+csrc/attention/dsa/fused_mqa_topk/fused_mqa_topk.cu
+  s_2a168c8fc55564::t_d0a6287472300f 16
+cmake/rocm_rdna_attn.cmake
+  s_2a168c8fc55564::t_d0a6287472300f 1-42
+recipes/models/zai-org/GLM-5.3-Flash.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,14,149-162,279-300
+tests/entrypoints/generate/structured_decisions/test_slot_strategy.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-237
+cmake/cpu_extension.cmake
+  s_2a168c8fc55564::t_d0a6287472300f 502
+rust/src/server/Cargo.toml
+  s_2a168c8fc55564::t_d0a6287472300f 13
+rust/src/server/src/model_names.rs
+  s_2a168c8fc55564::t_d0a6287472300f 9-12,20-25,27-28,40-42,48,51-53,61-64,68-69,72-75,99-107
+rust/src/server/src/grpc/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 11,23
+tests/distributed/test_shm_storage.py
+  s_2a168c8fc55564::t_d0a6287472300f 294-320
+rust/src/chat/src/output/default/unified.rs
+  s_2a168c8fc55564::t_d0a6287472300f 252,266
+docker/Dockerfile.cpu
+  s_2a168c8fc55564::t_d0a6287472300f 16,87,92-96,103-104,502
+rust/src/text/src/backend/hf/config.rs
+  s_2a168c8fc55564::t_d0a6287472300f 9-10,12,150,162-167,172-173,178-185,195,282-287,362,367-376,407,449,454-477,479-483
+docs/features/speculative_decoding/dynamic_speculative_decoding.md
+  s_2a168c8fc55564::t_d0a6287472300f 75
+rust/src/server/src/routes/openai/utils/metrics.rs
+  s_2a168c8fc55564::t_d0a6287472300f 109,112,140,143,159,162,175,178
+tests/compile/passes/test_scatter_split_replace.py
+  s_2a168c8fc55564::t_d0a6287472300f 10,23-25,35,52-59,119-120
+.buildkite/release-pipeline.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 236-238,240,248,253,261,266-267,269,271,279,284,292,297-298,339,341-342,350-351,354-355,357,359-360,368-369,372-373,454,456-458,464-466,484,486-488,494-496,527,529,534,536
+docs/benchmarking/cli.md
+  s_2a168c8fc55564::t_d0a6287472300f 63-89,1422,1604-1622
+rust/src/managed-engine/src/process.rs
+  s_2a168c8fc55564::t_d0a6287472300f 20-23,88-92,102-126,141,145-149,180-187,201,207,210-217,220,226-245,266,272-275,278-281,319-320,347-372,391-479
+rust/src/cmd/src/cli/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 8-9,16-17,19-21,48-65,78-83,92-93,118-121,129-131,266,272,290,292,306,316,454,458,478,754-755,757-758,762-765,767-781,788,792,829,832-837,840,1066,1077,1086-1087,1099,1139,1151,1160,1177,1187,1482-1536,2196-2197,2202,2331,2337,2355,2357,2371,2381,2573-2638,2706-2763,2990,2995,2997,3017,3023,3026,3043-3046,3048,3060,3062,3423,3429,3447,3449,3463,3473,3649-3650,3735,3740,3759,3761,3813,3873,3878,3897,3899,3951,4125,4130,4148,4150,4202,4389-4479
+rust/src/text/src/output/logprobs.rs
+  s_2a168c8fc55564::t_d0a6287472300f 90-95,145,151-152,154,201-317
+.agents/skills/review-vllm-security/references/failure-modes/authorization.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-42
+.buildkite/amd-disagg/pipeline-disagg.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 132-158,254-262,385-393,462-479,498,507,525,534
+rust/src/bench/src/output/console.rs
+  s_2a168c8fc55564::t_d0a6287472300f 140-161,347
+docs/getting_started/quickstart.md
+  s_2a168c8fc55564::t_d0a6287472300f 25,44,57,63
+rust/src/bench/src/output/json.rs
+  s_2a168c8fc55564::t_d0a6287472300f 38-41,44,65,68-69,185-195,270-288,302,315,596-604,638-641,696-745,763,765,786-787,789-1031,1039,1053,1083,1096
+rust/src/parser/src/unified/hf/fixtures/generate_differential.py
+  s_2a168c8fc55564::t_d0a6287472300f 6,99-280,412-562
+tests/benchmarks/test_throughput_cli.py
+  s_2a168c8fc55564::t_d0a6287472300f 11,486-539
+requirements/test/quantization_deps_rocm.txt
+  s_2a168c8fc55564::t_d0a6287472300f 1-9
+rust/src/parser/src/unified/hf/fixtures/differential.json
+  s_2a168c8fc55564::t_d0a6287472300f 118-320,641-981
+tests/distributed/test_dcp_direct_a2a_lse_reduce.py
+  s_2a168c8fc55564::t_d0a6287472300f 144-151,1136-1221
+recipes/models/deepseek-ai/DeepSeek-V4-Flash.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 822-823
+requirements/test/kv_connectors_cuda.in
+  s_2a168c8fc55564::t_d0a6287472300f 4,8
+csrc/rocm/skinny_gemms_int4_n6.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-7
+examples/rl/rlhf_http_ipc_no_vllm.py
+  s_2a168c8fc55564::t_d0a6287472300f 61-62,87-88,96-97,111-118,120,124-126,128,131-136,139-157
+.buildkite/test_areas/distributed.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 14,20,43-44,186,191,563-594,644-645,666,681,774,778,889-890,900,921,935-938
+csrc/rocm/skinny_gemms_wvsplitk.cu
+  s_2a168c8fc55564::t_d0a6287472300f 7,74-75,81-83
+rust/src/engine-core-client/src/protocol/logprobs.rs
+  s_2a168c8fc55564::t_d0a6287472300f 15,153-154,175-182
+vllm/distributed/kv_transfer/kv_connector/v1/mooncake_store/worker.py
+  s_2a168c8fc55564::t_5d23d51f5d0f14 24,45-48,69,85-87,101,116,141-142,172,530,546,553,555,754-789,818-819,838,1007-1009,1087,1232,1244,1251,1274,1291-1294,1304-1321,1446,1448,1462,1484-1486,1496,1498,1519-1530,1534-1536,1633-1635,1640-1642,1645,1776-1791,1861,1915,1929,1980,2009,2032,2047,2050,2056,2065,2116-2121,2149,2156-2161,2163-2164,2190,2204,2214,2223,2267,2279-2283,2386,2389,2417,2438,2440,2472,2482-2498,2508,2632-2637,2707-2716,2761
+rust/src/bench/src/backends/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 160-163,182
+cmake/external_projects/vllm_flash_attn.cmake
+  s_2a168c8fc55564::t_d0a6287472300f 42
+csrc/rocm/skinny_gemms_swmmac.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-224
+docs/serving/expert_parallel_deployment.md
+  s_2a168c8fc55564::t_d0a6287472300f 12,38-39,42,139-155,220-258,268-269,293-302,446,471-481
+docs/usage/troubleshooting.md
+  s_2a168c8fc55564::t_d0a6287472300f 33-53
+rust/src/chat/src/multimodal/models/hy_v4_vl/processor.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-1120
+docs/features/multimodal_inputs.md
+  s_2a168c8fc55564::t_d0a6287472300f 16-32,625,922-925,933-940,1144-1169,1325-1326,1332-1336
+rust/src/server/src/routes/render.rs
+  s_2a168c8fc55564::t_d0a6287472300f 21-22,24-25,28,40-47,56-57,60-78,81,86-87,94,97,101-104,118-119,130,141,169-172,176-178,183-188,192,195,198,203-204,211,215-218,222-224,229-230,232,234,236-260
+tests/v1/kv_connector/unit/test_mooncake_store_worker.py
+  s_2a168c8fc55564::t_5d23d51f5d0f14 13-14,23-31,34-37,70,72-78,80,85,95-100,141,143,145,188,216,226,238,240,251,258,260,265,450-453,455,464,474,484,489,495-496,506,508,515,517,525,527,531,747,752,754,759,834-874,1237,1242,1249,1260,1371,1379-1380,1383-1384,1429,1436,1439,1443,1447-1449,1547,1569,1576-1577,1581,1584-1587,1653,1661,1672-1673,1679,1684,1692,1769,1879,2058-2100,2144-2162,2478,2484,2487-2488,2765,2826,2878,2889,2891,2893,2895,2969-3071,3205,3207,3574-3580,3737,3740,3747,3755-3756,4028,4034,4038,4042-4043,4198,4202,4204,4245,4256-4257,4265,4318,4327-4328,4336,4386,4393-4394,4402,4600,4627,4639,4642,4680,4690,4692,4696,4698,4702,4764,4766,4770,4772,4776,4849,4883,4889-4890,4894,4897-4898,4921,4929-4930,4934,4937-4939,4968,4979,4982,4995-4996,5016,5033-5037,5039,5047,5068,5075,5094,5100-5101,5105,5108-5109,5146,5148,5150,5152,5156,5213,5217-5218,5222,5225-5226,5262-5264,5268,5270-5271,5300,5304-5305,5309,5312-5313,5356-5357,5360,5366,5370-5371,5375,5378-5379,5435,5438,5455,5458,5474,5478-5479,5483-5484,5533,5537-5538,5542-5543,5602,5605,5635,5661-5663,5729,5732,5735,5740,5851,5860,5911-5912,5918,5936-5937,5959-6030,6231-6232,6485-6486,6488,6491-6497,6560-6691
+csrc/cpu/spec_decode_utils.cpp
+  s_2a168c8fc55564::t_d0a6287472300f 380-392,394
+benchmarks/attention_benchmarks/mla_runner.py
+  s_2a168c8fc55564::t_d0a6287472300f 36,39-41,652,654,662-667,849-862,868-875,979,1022,1039,1189-1191,1193-1194,1197-1200,1229-1231,1233,1235,1263-1274,1300,1319-1320
+examples/rl/rlhf_sparse_nccl.py
+  s_2a168c8fc55564::t_d0a6287472300f 173
+rust/src/managed-engine/Cargo.toml
+  s_2a168c8fc55564::t_d0a6287472300f 17
+csrc/rocm/rdna_decode_configs.h
+  s_2a168c8fc55564::t_d0a6287472300f 1-708
+recipes/models/Qwen/Qwen3.5-9B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,93-108,128-129,131,138-141
+rust/src/chat/src/multimodal/models/hy_v4_vl/sampling.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-150
+recipes/models/vllm-sr/d3-nano.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,24,32,36-37,91-92,101,105
+tests/conftest.py
+  s_2a168c8fc55564::t_d0a6287472300f 243,302-351,357-367,435,473,1038,1097,2007-2046
+benchmarks/attention_benchmarks/runner.py
+  s_2a168c8fc55564::t_d0a6287472300f 46,246,260,348,355
+recipes/models/moonshotai/Kimi-K3.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,22,91,95,111,121,196,222-224,273-274,292,294,297,1871
+rust/src/chat/src/multimodal/models/hy_v4_vl.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-1544
+docs/design/nixl_kv_cache_lease.md
+  s_2a168c8fc55564::t_d0a6287472300f 37,45-123,215-217
+recipes/models/thinkingmachines/Inkling.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,270
+csrc/rocm/rdna_prefill_batch_configs.h
+  s_2a168c8fc55564::t_d0a6287472300f 1-826
+recipes/models/zai-org/GLM-5.2.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 462
+rust/src/engine-core-client/src/protocol/stats.rs
+  s_2a168c8fc55564::t_d0a6287472300f 8-9,27-28,32,34,36,38,40,44-47,146-152,294-296,300-307,310,325-330,336,458-465,476,500-541,570-571,576-577
+rust/src/chat/src/output/structural_tag.rs
+  s_2a168c8fc55564::t_d0a6287472300f 14,25-26,38-44,166,170-186
+csrc/pos_encoding_kernels.cu
+  s_2a168c8fc55564::t_d0a6287472300f 146-149,204-370,373
+rust/src/chat/src/renderer/inkling/fixtures/tool_media_input.json
+  s_2a168c8fc55564::t_d0a6287472300f 1-140
+docs/design/custom_op.md
+  s_2a168c8fc55564::t_d0a6287472300f 13,40,44-47
+csrc/ops.h
+  s_2a168c8fc55564::t_d0a6287472300f 252-259,387,519-579,699
+csrc/rocm/torch_bindings.cpp
+  s_2a168c8fc55564::t_d0a6287472300f 55-59,90-123
+docs/models/pooling_models/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 191-197
+.buildkite/test_areas/models_language.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 64,67,80,83-84,91,98,115,134,147-153,156,164-169
+benchmarks/kernels/benchmark_moe.py
+  s_2a168c8fc55564::t_d0a6287472300f 712,911-919,1087-1090
+benchmarks/kernels/ir/bench_ir_ops.py
+  s_2a168c8fc55564::t_d0a6287472300f 52
+rust/src/engine-core-client/src/client/imp.rs
+  s_2a168c8fc55564::t_d0a6287472300f 24,34,392-393,396-413,667-671,674,676,695-758
+.buildkite/intel_jobs/basic_correctness_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 34-52
+csrc/fused_qknorm_rope_cache_kernel.cu
+  s_2a168c8fc55564::t_d0a6287472300f 18,29-30,45,283-295,314-315,325-326,344,357,404,502-508,511-513,559,562-563,577-578,581-584,586
+rust/src/server/src/routes/openai/completions/convert.rs
+  s_2a168c8fc55564::t_d0a6287472300f 10,24-25,29,33-39,42-43,79-86,133-134,136-137,193-210,226,272-273,280,284-302,304,344-347,390-393,432,453,515,518-522,524,528,532,536,539-543,545,566,649-650,674-675,699,701,725,727,750,752,771,797,799,822,844,868,891,912,935,954
+rust/src/chat/src/multimodal/models/inkling2.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-238
+rust/src/server/src/routes/inference/abort_requests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-45
+csrc/layernorm_quant_kernels.cu
+  s_2a168c8fc55564::t_d0a6287472300f 26,33-34,77,93,103-104,118-119,139,167,175,177-178,181,197,202,217,279
+rust/src/engine-core-client/src/protocol/handshake.rs
+  s_2a168c8fc55564::t_d0a6287472300f 148-163
+rust/src/server/src/state.rs
+  s_2a168c8fc55564::t_d0a6287472300f 15,111-117,211-224
+rust/src/chat/src/renderer/inkling/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 41-42,54,59,75-76,81,96-107,112-117,154-160,163,170-183,185,252,259-286,336,338-364,371-373,497-498,503-511,532
+rust/src/bench/src/backends/openai_completions.rs
+  s_2a168c8fc55564::t_d0a6287472300f 41
+rust/src/chat/src/output/harmony/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 97,99-101,112,401,415
+rust/src/engine-core-client/src/mock_engine.rs
+  s_2a168c8fc55564::t_d0a6287472300f 84-86
+csrc/gdn/fused_gdn_decode_16bit_kernel.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-450
+docs/design/mm_processing.md
+  s_2a168c8fc55564::t_d0a6287472300f 81-109,117-128
+rust/src/llm/src/request_metrics.rs
+  s_2a168c8fc55564::t_d0a6287472300f 145,156,183-193
+rust/src/tracing/src/timing.rs
+  s_2a168c8fc55564::t_d0a6287472300f 238-242,254
+benchmarks/attention_benchmarks/common.py
+  s_2a168c8fc55564::t_d0a6287472300f 21,192-194,205,207,211-215,217,220,236,270,307,314,328,348-352,429-432,470,485-489
+rust/src/server/src/grpc/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 31-33,40,59,69-72,74-75,233,240,253-256,339-346,365,370,867,953,1028,1570,1580,1584,1588,1593,1603-1605,1776-1821,3056-3708
+rust/src/text/src/output/decoded.rs
+  s_2a168c8fc55564::t_d0a6287472300f 16,28-30,46,96-99,106-107,125-127,193-196,201,206-209,217,232,286,294,305,307-308,324-326,330-331,336,340,352,380,407,585,648,693,860,1034,1038-1039,1060-1081
+cmake/external_projects/tml_fa4.cmake
+  s_2a168c8fc55564::t_d0a6287472300f 17
+benchmarks/kernels/benchmark_mhc_flashinfer_mega.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-147
+docs/design/debug_vllm_compile.md
+  s_2a168c8fc55564::t_d0a6287472300f 97
+rust/src/tokenizer/src/hf.rs
+  s_2a168c8fc55564::t_d0a6287472300f 16-17,147-177,188,215,221,266-268,354-363
+recipes/models/internlm/Intern-S2-Preview.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 199
+tests/compile/passes/distributed/test_fusion_all_reduce.py
+  s_2a168c8fc55564::t_d0a6287472300f 660,847
+tests/config/test_speculative_draft_hf_overrides.py
+  s_2a168c8fc55564::t_d0a6287472300f 345
+tests/compile/test_wrapper.py
+  s_2a168c8fc55564::t_d0a6287472300f 5,7,20,127-160,199-232
+recipes/models/mistralai/Mistral-Small-4-119B-2603.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 163,174
+rust/src/text/src/request.rs
+  s_2a168c8fc55564::t_d0a6287472300f 204-225
+.buildkite/scripts/ci-otel/tests/test_ci_otel.py
+  s_2a168c8fc55564::t_d0a6287472300f 295-301,326-419,1097-1103,1105-1106,1113-1114,1166-1220
+csrc/attention/dsa/topk/topk_histogram_4096.cuh
+  s_2a168c8fc55564::t_d0a6287472300f 123,127-131
+docs/features/quantization/llm_compressor/fp8.md
+  s_2a168c8fc55564::t_d0a6287472300f 20-22
+rust/src/server/src/routes/openai/responses.rs
+  s_2a168c8fc55564::t_d0a6287472300f 48,55,57,62,72-77,95-98,100,102-103,404
+tests/compile/passes/test_functionalization.py
+  s_2a168c8fc55564::t_d0a6287472300f 11,135-139,142,145-146,161-162,169,172,174-176,180,241-242
+rust/src/server/src/routes/openai/chat_completions/types.rs
+  s_2a168c8fc55564::t_d0a6287472300f 13,18,22-25,163-165,285-291,337,368-369,375-385,517-518,556-558
+examples/generate/multimodal/vision_language_multi_image_offline.py
+  s_2a168c8fc55564::t_d0a6287472300f 685
+tests/distributed/test_muse_spark_token_shard.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-47
+docs/features/initialized_snapshots.md
+  s_2a168c8fc55564::t_d0a6287472300f 13-34,65-88,142-145,149-154,162-170,201-205
+recipes/models/RecursiveSI/flint.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 9,20,23
+rust/src/chat/src/parser/reasoning/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 12-14,34,78
+recipes/models/moonshotai/Kimi-K2-Instruct.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 201-203
+recipes/models/vllm-sr/d3-lite.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,24,32,36-37,91,100,104
+tests/distributed/test_engram_dp_shard.py
+  s_2a168c8fc55564::t_d0a6287472300f 15,21,37-38,65,78-80,83-87,107-114,201,246-247,250-251,261-264,268,277,281-290,297-400,512,514-516,565-574,599,602-607,612-613,615-616,621-641,643-648,658-664,700-702,705,707-712,750-751,758-761,890,903,1042,1047,1051-1061,1105
+tests/entrypoints/generate/structured_decisions/test_decisions.py
+  s_2a168c8fc55564::t_d0a6287472300f 14,31,34-35,42-47
+docs/features/speculative_decoding/acceptance_metrics.md
+  s_2a168c8fc55564::t_d0a6287472300f 54-55,68,70,72-74,80,106
+tests/compile/test_compile_ranges.py
+  s_2a168c8fc55564::t_d0a6287472300f 143-162
+recipes/models/Google/gemma-4-12B-it.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 170,293
+recipes/models/openai/gpt-oss-120b.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 269,282
+docs/training/direct_reload.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-66
+recipes/models/MiniMaxAI/MiniMax-M2.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 225-226
+examples/tool_chat_template_granite_20b_fc.jinja
+  s_2a168c8fc55564::t_d0a6287472300f 111,128-130
+.buildkite/scripts/docker-build-metadata-args.sh
+  s_2a168c8fc55564::t_d0a6287472300f 6
+rust/src/llm/src/log_stats.rs
+  s_2a168c8fc55564::t_d0a6287472300f 16-17,32,36,62,66,79,148,158-161,255,286,325-326,332,376,380,453-455,486,548-549,562-583,601,608,619
+recipes/models/vllm-sr/d3-edge.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,24,32,36-37,91,100,104
+rust/src/server/src/routes/tokenize/types.rs
+  s_2a168c8fc55564::t_d0a6287472300f 19,89-90,105-111,131,190-192,194-195,200-236,319
+.buildkite/test-amd.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 143,147,416,420,489,493,532,536,554,558,660,664,736,740,758,762,979,983,1000,1004,1014,1018,1048,1052,1089,1093,1107,1111,1187,1192,1271,1275,1323-1337,1362,1366,1415-1420,1441-1446,1465-1471,1474-1475,1477,1481,1566,1571,1575,1587,1591,1836,1840,1873,1877,1901,1905,1919,1923,1944-1946,1950-1974,1989,1993,2038,2042,2055,2059,2105,2110,2130,2134,2144,2148,2224,2230-2231,2389-2390,2429-2430,2446-2447,2462-2463,2478-2479,2575,2579,2985-2986,3040-3041,3067,3216,3821,3825,4583-4587,5325-5347,5726-5727,5942-5943,5987,5993-5994
+.buildkite/amd-disagg/run_xPyD_disagg.slurm
+  s_2a168c8fc55564::t_d0a6287472300f 39-41,43-46,544
+docs/design/attention_backends.md
+  s_2a168c8fc55564::t_d0a6287472300f 182-183,189-206
+rust/src/text/src/backend/hf/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 11,13,19,24-26,28,46-47,60,76-82,93,159-162,168,172-173,176-177,180-184,186-195,197,200-209,216,276,297,349,360,362,364-366,369-375,409-411,413,430,436-540
+.buildkite/intel_jobs/quantization_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 13
+rust/src/server/src/config.rs
+  s_2a168c8fc55564::t_d0a6287472300f 13,21,25,325-328,347-350,355-356,394,396-397,401-404,446-448
+docs/features/moriio_connector_usage.md
+  s_2a168c8fc55564::t_d0a6287472300f 141
+recipes/models/Qwen/Qwen3.5-4B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,79,94-102,122-123,125,132-135
+.buildkite/image_build/image_build.sh
+  s_2a168c8fc55564::t_d0a6287472300f 249-281,427
+recipes/models/moonshotai/Kimi-K2.7-Code.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 235
+csrc/cpu/cpu_attn_impl.hpp
+  s_2a168c8fc55564::t_d0a6287472300f 734-736
+docs/models/pooling_models/classify.md
+  s_2a168c8fc55564::t_d0a6287472300f 46
+recipes/models/jinaai/jina-reranker-m0.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 88
+recipes/models/inclusionAI/Ring-1T-FP8.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 114
+rust/src/parser/src/unified/hf/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 18,330-332,334-344
+benchmarks/auto_tune/auto_tune.sh
+  s_2a168c8fc55564::t_d0a6287472300f 21-22,43,101-103,257-262
+recipes/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 28-36
+rust/src/engine-core-client/src/tests/client.rs
+  s_2a168c8fc55564::t_d0a6287472300f 40,44,577-584,660-700,2372-2446,4054,4069,4150,4159,4167-4168,4177,4194,4208,4342-4344,4348-4350,4362-4364
+requirements/test/quantization_deps_cuda.txt
+  s_2a168c8fc55564::t_d0a6287472300f 1-9
+rust/src/chat/src/multimodal/models/muse_spark/processor.rs
+  s_2a168c8fc55564::t_d0a6287472300f 597,736,875
+docs/configuration/optimization.md
+  s_2a168c8fc55564::t_d0a6287472300f 24,27-64,78
+.agents/skills/review-vllm-security/references/failure-modes/resource-budgets.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-54
+.buildkite/test_areas/docker.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,36
+docker/Dockerfile
+  s_2a168c8fc55564::t_d0a6287472300f 26,233-237,779,931-933,1173-1187
+recipes/models/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,31,188
+vllm/distributed/kv_transfer/kv_connector/v1/mooncake_store/layout.py
+  s_2a168c8fc55564::t_5d23d51f5d0f14 24,32,51,247
+.buildkite/hardware_tests/cpu.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 42-45,68,165,169,175-176
+tests/entrypoints/openai/chat_completion/test_enable_force_include_usage.py
+  s_2a168c8fc55564::t_d0a6287472300f 62-70
+rust/src/chat/src/renderer/inkling/inkling2.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-437
+.buildkite/intel_jobs/lm_eval_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 11,28
+recipes/models/mistralai/Mistral-Large-4-1T-A52B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 12,34-35,812-813,860
+rust/src/server/src/routes/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 32,631,636-642,662,719,795,819-830,832,837,839-840,843-844,850,860-917,1025,1040-1295,1360,1367,1369-1381,1383-1393,1430,1432,1437-1438,1445-1491,1493,1496-1501,1503-1511,1514-1516,1519-1678,1889-1908,1934,1936,1939,1966-2081,2129-2131,2134-2166,2170-2171,2175-2176,2178-2233,2343-2360,2368,2371,2460-2463,2465,2483-2484,2649-2689,2710-2809,2950,2952,3108,3210,3694,3765,3880-3902,4013-4028,4036,4050-4114,4340,4355,4554,4619-4635,4639,4708,5350-5352,5355-5863,5875-5876,5920-6287,6289-6291,6362-6417,6430-6432,6488,6772-6825,6955-6986,7041-7111,7117,7164,7188,7205,7505-7509,7516-7534,7701-7705,7713-7725,7730-7738,7783-7785,7818-7832,7840,7870,8973,9015,9034-9044,9350-9384,9388,9409-9508,9513-9533,9535-9554,9556-9571,9577,9616,9693-9708,9872-9875,9889,10704-10705,10718-10729,10731-10733,10735-10745,11398,12653,12690,12734,12759,12783,12817,12928,12949,12969,12990,13010,13030,13052,13072,13094,13133,13826,14211-14215,14238-14240,14243,14264-14273,14537-14687,14691,14747,14767-14768,14776-14784,14790,14802-14803
+rust/src/parser/src/unified/hf/parser.rs
+  s_2a168c8fc55564::t_d0a6287472300f 20,29,31-32,52-56,63-67,128,131,137-142,144,180,182,221,225,229-237,284-290,293-301,304-308,310,511-515,681-688,691-692,694-695,697-698,700-707,710-711,720-732
+recipes/models/tencent/Hy4.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 1-207
+rust/src/engine-core-client/src/client/stream.rs
+  s_2a168c8fc55564::t_d0a6287472300f 178,180-182
+rust/src/chat/src/multimodal/preprocessed.rs
+  s_2a168c8fc55564::t_d0a6287472300f 54,61-78
+rust/src/engine-core-client/src/protocol/tensor.rs
+  s_2a168c8fc55564::t_d0a6287472300f 499-513
+rust/src/server/src/grpc/inference.rs
+  s_2a168c8fc55564::t_d0a6287472300f 15,274,334-335,343,361,364-380,392,418-471
+rust/src/engine-core-client/src/protocol/output.rs
+  s_2a168c8fc55564::t_d0a6287472300f 22,211-216,225-244,371-382,486-487,503-513,515-527,591,606,610,725-803
+benchmarks/fused_kernels/silu_mul_block_quant_benchmark.py
+  s_2a168c8fc55564::t_d0a6287472300f 20
+requirements/test/cpu.txt
+  s_2a168c8fc55564::t_d0a6287472300f 2,228,915-985,1077-1204,1273-1275,1304-1306,1578-1633,1727-1730,1911-1942,2074-2201,2322-2324,2466-2469,2627-2655,2721-2862,3131-3282,3287-3340,3716-3732,3740-3745,3812-3884,3897,3914,4203-4261,4266,4406-4408,4968-5002,5004-5006,5029-5169,5207-5279,5285-5287,5358-5463,5509-5545,5550,5602-5675,5790-5893,6250-6378,6436-6438,6440-6489,6491-6534,6541-6602,6606,6610,6950-7005,7224-7244,7293-7295,7373,7399-7401,7761-7806,7808-8032
+.agents/skills/review-vllm-security/references/failure-modes/parser-and-rendering.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-37
+rust/src/llm/src/output.rs
+  s_2a168c8fc55564::t_d0a6287472300f 28,116,205-208,273,287,305,378-379,503,508,569
+rust/src/server/src/lib.rs
+  s_2a168c8fc55564::t_d0a6287472300f 13,29,37-38,49,78-102,132,135,146,207-208,213,295-297,304-305,325-329,429,436-438,504-505,525-576
+rust/src/server/src/lora.rs
+  s_2a168c8fc55564::t_d0a6287472300f 8,10,14,17,19,21,153-155,170,204-266,275,279-285,291-296,301,304-321,365,432-440,452-453,485,491,497-544
+docker/Dockerfile.ppc64le
+  s_2a168c8fc55564::t_d0a6287472300f 11,87,147
+rust/src/server/src/routes/inference/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4,7
+.buildkite/hardware_tests/amd.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 20,26-27,42-43
+recipes/models/Qwen/Qwen3.5-35B-A3B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,83,89,97,121-149,171-172,174,181-184
+tests/compile/test_depyf_compat.py
+  s_2a168c8fc55564::t_d0a6287472300f 85-92
+benchmarks/kernels/benchmark_kimi_k3_attn_res.py
+  s_2a168c8fc55564::t_d0a6287472300f 36,46
+csrc/rocm/skinny_gemms_int4_n8.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-7
+.buildkite/test_areas/cuda.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 49
+rust/src/parser/src/unified/beam/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 545-575,905
+rust/src/server/src/grpc/convert.rs
+  s_2a168c8fc55564::t_d0a6287472300f 12-15,123,165,207-214,282-285,287-290,292-293,298-303,308-347,380-382,388,397,538,679-777,1191,1203-1204,1206,1208-1217
+requirements/test/kv_connectors_cuda.txt
+  s_2a168c8fc55564::t_d0a6287472300f 2,903-934,1240-1253,1261-1412,1818-1890,2128-2130,2360-2362,2367-2507,2518-2520,2524-2597,2981-2983,3039-3041
+docs/features/automatic_prefix_caching.md
+  s_2a168c8fc55564::t_d0a6287472300f 56,60,64
+requirements/test/cuda.txt
+  s_2a168c8fc55564::t_d0a6287472300f 2,234,934-1004,1096-1223,1324-1326,1357-1359,1632-1687,1784-1787,1968-1999,2131-2258,2380-2382,2526-2529,2688-2716,2782-2923,3198-3349,3354-3407,3789-3805,3813-3818,3886-3958,3971,3988,4374-4432,4437,4578-4580,5144-5178,5180-5182,5206-5346,5384-5456,5462-5464,5535-5640,5686-5722,5727,5779-5852,5968-6071,6429-6557,6616-6618,6620-6669,6671-6714,6721-6782,6786,6790,7133-7188,7474-7476,7558,7584-7586,7946-7991,7995-8219
+rust/src/chat/src/multimodal/models.rs
+  s_2a168c8fc55564::t_d0a6287472300f 15-16,25-26
+docs/features/engram.md
+  s_2a168c8fc55564::t_d0a6287472300f 67-68,74-81,87-89,186-250,258-259
+rust/src/engine-core-client/src/protocol/dtype.rs
+  s_2a168c8fc55564::t_d0a6287472300f 98-99,136-140,154-166,257
+rust/src/server/src/routes/openai/utils/types.rs
+  s_2a168c8fc55564::t_d0a6287472300f 11,256-267,648-666,734,751-765
+benchmarks/kernels/benchmark_thinking_budget.py
+  s_2a168c8fc55564::t_d0a6287472300f 30
+benchmarks/kernels/benchmark_multimem_reduce_scatter.py
+  s_2a168c8fc55564::t_d0a6287472300f 35
+examples/features/logging_configuration.md
+  s_2a168c8fc55564::t_d0a6287472300f 53-54
+docs/models/hardware_supported_models/xpu.md
+  s_2a168c8fc55564::t_d0a6287472300f 67-69
+docs/serving/online_serving/speech_to_text.md
+  s_2a168c8fc55564::t_d0a6287472300f 122-124,134,145-169
+rust/src/server/src/routes/inference/generate/convert.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4-5,9,13-14,24-25,43-44,57,73-89,105-106,108,124,132,139,141,147,211-293
+rust/src/server/src/routes/tokenize.rs
+  s_2a168c8fc55564::t_d0a6287472300f 24,27-30,43-44,48-50,53-59,109-110,112-115,128-131,137
+recipes/models/inclusionAI/Ling-3.1-flash.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,18,81,105,162
+tests/benchmarks/test_decisions_request_func.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-66
+rust/src/parser/src/unified/hf/pcre.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-261
+tests/entrypoints/launchers/test_shutdown.py
+  s_2a168c8fc55564::t_d0a6287472300f 70-79,261,273,319,516,528,560
+rust/proto/build.rs
+  s_2a168c8fc55564::t_d0a6287472300f 10
+benchmarks/backend_request_func.py
+  s_2a168c8fc55564::t_d0a6287472300f 24,40
+.agents/skills/review-vllm-security/references/failure-modes/fetch-and-decoder-policy.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-35
+.buildkite/scripts/hardware_ci/run-amd-test.sh
+  s_2a168c8fc55564::t_d0a6287472300f 110-112,115-138,178-179,186-190
+benchmarks/kernels/benchmark_2d_silu_mul_fp8_quant.py
+  s_2a168c8fc55564::t_d0a6287472300f 49
+csrc/rocm/rdna_registry.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-376
+docs/models/structured_decisions_models.md
+  s_2a168c8fc55564::t_d0a6287472300f 16,397-426
+examples/disaggregated/disaggregated_serving/disagg_proxy_pushconnector_demo.py
+  s_2a168c8fc55564::t_d0a6287472300f 279-284
+examples/rl/rlhf_sharded_rdt_small_ep.py
+  s_2a168c8fc55564::t_d0a6287472300f 91-92,131-136,144-145,185-186,243-252
+.buildkite/test_areas/kernels.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 139-148,152-156,172-176,569,578,580-583,589,603,605-606,617,619,627,631,633,663-665,669,691,719-720,744-746,754,760-761,769-770,852,855,861,878-879,912,916-917,938-939,1242,1370
+rust/src/bench/src/multi_turn.rs
+  s_2a168c8fc55564::t_d0a6287472300f 533,536,540,546
+recipes/models/inclusionAI/Ling-3.0-flash-VL.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,16,94
+rust/src/chat/src/multimodal/image.rs
+  s_2a168c8fc55564::t_d0a6287472300f 79
+rust/src/chat/src/multimodal/input.rs
+  s_2a168c8fc55564::t_d0a6287472300f 7-17,22,27-40
+rust/src/chat/src/renderer/inkling/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 21,24,128,199-222
+rust/src/chat/tests/roundtrip.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1086,1161
+rust/src/cmd/src/cli.rs
+  s_2a168c8fc55564::t_d0a6287472300f 26,34,42-44,47,73-78,157-160,219-220,226-254,268,277,283,296-300,306-331,366-379,492,497-503,511-519,634-647,716-729,858-860,943-951,978-986,1009-1012,1064-1065,1085,1088,1104,1106,1121,1159-1160,1179,1182,1198,1200,1215,1223-1231,1249-1250,1515-1516,1596-1601,1604,1610-1623,1635
+rust/src/mock-engine/src/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 147-217
+rust/src/server/src/middleware/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 6
+rust/src/server/src/routes/openai/responses/tools.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4-5,20-22,27-112,244,249,363-492
+tests/distributed/test_comm_ops.py
+  s_2a168c8fc55564::t_d0a6287472300f 26-31,54,59,80,86,111,121,145,150,157,182,188,195,214-236,498,500-503,590-607,830,835,864-869
+tests/distributed/test_context_parallel.py
+  s_2a168c8fc55564::t_d0a6287472300f 67
+.buildkite/intel_jobs/distributed_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 11,27
+rust/src/server/src/grpc/health.rs
+  s_2a168c8fc55564::t_d0a6287472300f 12-13,57,106,111-114,155-157,173,195,245-263
+recipes/models/thinkingmachines/Inkling-Small.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,283
+docs/design/moe_kernel_features.md
+  s_2a168c8fc55564::t_d0a6287472300f 76-86,106
+docs/design/nixl_kv_push_connector.md
+  s_2a168c8fc55564::t_d0a6287472300f 241-242,247-250,254-260,264-265,272-274,278-297
+docs/features/nixl_connector_usage.md
+  s_2a168c8fc55564::t_d0a6287472300f 5-6,140-143,241-242,421-425,498
+examples/generate/multimodal/qwen3_omni/only_thinker.py
+  s_2a168c8fc55564::t_d0a6287472300f 207-208
+recipes/models/Qwen/Qwen3.8-Flash-Next.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,16,23,144-149,248-250,261,379-385,393,467-471
+docs/features/speculative_decoding/fly.md
+  s_2a168c8fc55564::t_d0a6287472300f 27-29,33-51
+rust/proto/render.proto
+  s_2a168c8fc55564::t_d0a6287472300f 1-254
+rust/src/server/src/routes/inference/generate/validate.rs
+  s_2a168c8fc55564::t_d0a6287472300f 16-17,20-21,118,120-126,130,137
+tests/distributed/test_dcp_a2a.py
+  s_2a168c8fc55564::t_d0a6287472300f 716-770
+benchmarks/benchmark_topk_topp.py
+  s_2a168c8fc55564::t_d0a6287472300f 35
+recipes/models/internlm/Intern-S2-397B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 237
+tests/entrypoints/llm/test_collective_rpc.py
+  s_2a168c8fc55564::t_d0a6287472300f 25
+rust/src/tracing/Cargo.toml
+  s_2a168c8fc55564::t_d0a6287472300f 9-12,16,19-20
+rust/src/engine-core-client/src/transport.rs
+  s_2a168c8fc55564::t_d0a6287472300f 13,20-22,30,110-112,141-145,200,391,397-398,444,466,474-475,747,771-812
+.buildkite/test_areas/lm_eval.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 19,21,35,39,434,460,481,946,949,1247,1251
+CMakeLists.txt
+  s_2a168c8fc55564::t_d0a6287472300f 476-477,652,654,1151-1152,1183-1206,1258,1354-1357,1654,1663,1670-1673,1824-1841,1879-1885
+docs/features/quantization/formats.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-115
+docs/getting_started/installation/gpu.xpu.inc.md
+  s_2a168c8fc55564::t_d0a6287472300f 11,98-100,138
+recipes/models/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 246
+benchmarks/attention_benchmarks/benchmark.py
+  s_2a168c8fc55564::t_d0a6287472300f 55-56,1136-1138,1142,1179,1196,1235,1284,1393-1394,1404-1412,1426,1433
+benchmarks/kernels/benchmark_gdn_chunk.py
+  s_2a168c8fc55564::t_d0a6287472300f 79
+benchmarks/kernels/benchmark_rope.py
+  s_2a168c8fc55564::t_d0a6287472300f 8,69-73
+recipes/models/vllm-sr/d3-flash.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,24,32,36-37,91,100,104
+.agents/skills/review-vllm-security/references/failure-modes/artifact-trust.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-36
+csrc/rocm/skinny_gemms.cuh
+  s_2a168c8fc55564::t_d0a6287472300f 100-109,211-217,338-979
+docker/docker-bake-rocm.hcl
+  s_2a168c8fc55564::t_d0a6287472300f 59
+recipes/models/meta-llama/Llama-3.1-8B-Instruct.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 283-284
+recipes/models/mistralai/Mistral-Medium-3.5-128B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 157,206
+rust/proto/src/lib.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4
+csrc/cpu/topk_topp_sampler.cpp
+  s_2a168c8fc55564::t_d0a6287472300f 1-813
+examples/rl/rdt_vllm_serve.py
+  s_2a168c8fc55564::t_d0a6287472300f 32
+rust/src/bench/src/metrics/calculator.rs
+  s_2a168c8fc55564::t_d0a6287472300f 6,212-213,219-250,409-410,498-531
+rust/src/parser/src/unified/inkling.rs
+  s_2a168c8fc55564::t_d0a6287472300f 12-14,17,34-35,50-66,121-125,134-137,148-150,156-157,170,275-332,527-531,565,665-671,996-1144
+csrc/rocm/moe_w4a8_decode_rdna3.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-549
+requirements/test/cuda.in
+  s_2a168c8fc55564::t_d0a6287472300f 4,16,43-44,76-77
+rust/src/shm-object-storage/Cargo.toml
+  s_2a168c8fc55564::t_d0a6287472300f 1-21
+tests/distributed/test_eplb_utils.py
+  s_2a168c8fc55564::t_d0a6287472300f 4-6,8,11-19,21-28,30-75,83-103,132,163,179,200,226,237-562,583
+rust/src/parser/src/tool/minimax_m3.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4,6,9,13-17,30,32-92,95-101,105-133,140-143,146-155,160-169,212-218,220,224,229,231,235,243,245-278,282-304,309-313,319,323,327,329-333,335,345,347-348,354-358,368,379-388,400-402,407-408,412-413,418-419,424-427,429,436,441-456,458-532,534-548,550,555,564-567,581-582,586-588,595,599,604-605,619-621,664-666,668-672,674,677-724,850-854,859,868,887,900,923,944,973,1015,1040,1061,1078,1106,1117,1131,1140-1142,1144-1187,1197,1206,1218,1228,1246-1253,1260,1275,1295,1317-1443
+.buildkite/intel_jobs/misc_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 230-248,255,382-385,406-407,433-483
+tests/entrypoints/multimodal/openai/chat_completion/test_chat_completion_with_mixed_audio_embeds.py
+  s_2a168c8fc55564::t_d0a6287472300f 67,126
+rust/src/parser/src/unified/muse.rs
+  s_2a168c8fc55564::t_d0a6287472300f 23-29,35-37,41,44,52-57,77-80,102-106,108-126,129,139-140,148-197,242,253,263-268,270-284,287-318,320-334,369,430,490-579,583,621,644,653-671,717,759,783,785-814,1029-1032,1082-1327,1362-1366,1374-1378,1586-1614,1616
+docker/Dockerfile.rocm_base_gfx1250
+  s_2a168c8fc55564::t_d0a6287472300f 13,45,52-56,65,67
+tests/distributed/test_sharded_rdt_producer.py
+  s_2a168c8fc55564::t_d0a6287472300f 394-400,402,697-723,970-974
+.buildkite/test_areas/model_executor.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 72,82,87-179
+docs/features/custom_logitsprocs.md
+  s_2a168c8fc55564::t_d0a6287472300f 110,145
+tests/entrypoints/common/test_cli_args.py
+  s_2a168c8fc55564::t_d0a6287472300f 81-91,96
+rust/src/tracing/src/json.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-378
+docs/features/quantization/modelopt.md
+  s_2a168c8fc55564::t_d0a6287472300f 23-29,32-37,76-78,81-82
+recipes/models/openbmb/MiniCPM-OCR-1.0.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 1-162
+rust/src/engine-core-client/src/protocol/logprobs/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 9-11,191,222,234,257,283,321,341,367-368,392,454,519-542
+rust/src/server/src/grpc/control.rs
+  s_2a168c8fc55564::t_d0a6287472300f 179
+docs/training/weight_transfer/nccl.md
+  s_2a168c8fc55564::t_d0a6287472300f 106-115,235-240,309
+recipes/models/MiniMaxAI/MiniMax-M3.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,1065,1082
+rust/src/mock-engine/src/io.rs
+  s_2a168c8fc55564::t_d0a6287472300f 12,20,26-27,59,70-73,99,113
+tests/entrypoints/llm/test_prompt_validation.py
+  s_2a168c8fc55564::t_d0a6287472300f 28-42
+tests/engine/test_arg_utils.py
+  s_2a168c8fc55564::t_d0a6287472300f 107-126,635-648,680-705
+recipes/models/Qwen/Qwen3-Coder-480B-A35B-Instruct.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 186
+.agents/skills/review-vllm-security/references/failure-modes/input-invariants.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-41
+docs/contributing/ci/nightly_builds.md
+  s_2a168c8fc55564::t_d0a6287472300f 15,82
+mkdocs.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 64,151
+rust/src/chat/src/multimodal/models/step3_vl/processor.rs
+  s_2a168c8fc55564::t_d0a6287472300f 297,533,578,598,621
+.github/workflows/macos-smoke-test.yml
+  s_2a168c8fc55564::t_d0a6287472300f 39
+rust/src/text/src/error.rs
+  s_2a168c8fc55564::t_d0a6287472300f 109-111,132
+recipes/models/Qwen/Qwen3.5-0.8B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,66,86-87,89
+rust/src/chat/src/multimodal/models/inkling2/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-150
+.buildkite/ci_config.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 16-17,20-30,37-51
+csrc/inkling2/allreduce_conv_mix.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-858
+recipes/models/MiniMaxAI/MiniMax-M2.7.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 239-240
+rust/src/engine-core-client/src/protocol/request.rs
+  s_2a168c8fc55564::t_d0a6287472300f 16,182-217,300,388,416-422,436,442,444,447-452
+rust/src/llm/src/lib.rs
+  s_2a168c8fc55564::t_d0a6287472300f 5,16,18,28,34,39,61-62,165,220-264,281-283
+.agents/skills/review-vllm-security/SKILL.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-75
+benchmarks/replayssm/e2e_decode_speedup.py
+  s_2a168c8fc55564::t_d0a6287472300f 51,212-213
+.agents/skills/review-vllm-security/references/failure-modes/cache-and-request-ownership.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-42
+csrc/inkling2/conv_mix.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-1027
+rust/src/bench/src/multi_run.rs
+  s_2a168c8fc55564::t_d0a6287472300f 6,106,111-113
+rust/src/chat/src/renderer/selection.rs
+  s_2a168c8fc55564::t_d0a6287472300f 47,61
+.buildkite/test_areas/pytorch.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 43,45,306,308
+requirements/test/quantization_deps.in
+  s_2a168c8fc55564::t_d0a6287472300f 1-13
+docs/serving/online_serving/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 31-33
+rust/src/cmd/src/cli/unsupported.rs
+  s_2a168c8fc55564::t_d0a6287472300f 120-127,314-318,386-389,431-435,438-440,445-446,448
+rust/src/server/src/middleware/body_guard.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-53
+.buildkite/intel_jobs/engine_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 51-54,62,67-68
+rust/src/server/src/routes/openai/utils/choices.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4-5,25-39,47,49-58,61-66,70,74,78,83,85,100-132
+tests/distributed/aux_output_connector/test_store.py
+  s_2a168c8fc55564::t_d0a6287472300f 14,21,90,93,102,108,1934-1949,2031-2036,2047-2129
+tests/distributed/test_mnnvl_alltoall.py
+  s_2a168c8fc55564::t_d0a6287472300f 19-24,26-37,49-187
+recipes/models/internlm/Intern-S1.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 165-168
+recipes/models/inclusionAI/Ming-3.0-asr-tiny.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,11-12,16,19,47-52,90-104
+rust/src/server/src/grpc/render.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-421
+csrc/rocm/skinny_gemms_int4.h
+  s_2a168c8fc55564::t_d0a6287472300f 5,45-47
+recipes/models/zai-org/GLM-5.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 220
+cmake/external_projects/triton_kernels.cmake
+  s_2a168c8fc55564::t_d0a6287472300f 15-16
+examples/generate/multimodal/audio_language_offline.py
+  s_2a168c8fc55564::t_d0a6287472300f 116
+benchmarks/auto_tune/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 54,140
+rust/src/chat/src/output/harmony/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 49,80,448-452,455,470-478
+tests/distributed/test_pipeline_parallel.py
+  s_2a168c8fc55564::t_d0a6287472300f 45
+tests/distributed/test_pynccl.py
+  s_2a168c8fc55564::t_d0a6287472300f 539
+tests/entrypoints/generate/generative_scoring/test_generative_scoring.py
+  s_2a168c8fc55564::t_d0a6287472300f 40,45
+tests/config/test_config_utils.py
+  s_2a168c8fc55564::t_d0a6287472300f 38,165,233,240
+tests/entrypoints/openai/chat_completion/test_batched_chat_completions.py
+  s_2a168c8fc55564::t_d0a6287472300f 33,42,58,64-67,71-113,151-173,409,441,521-581,622
+rust/src/chat/tests/grammar_replay/DeepSeek-V4.1-Flash.txt
+  s_2a168c8fc55564::t_d0a6287472300f 4
+rust/src/server/src/render.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4,10-13,15,20,22,24,26,28-29,45-47,54-55,68-79,98-107,116-186,197,200,202,207-208,218-228,232,252,266-272,294-311,318-373,375,382-404,417,423,435-439
+csrc/rocm/rdna_attn_instances.cuh
+  s_2a168c8fc55564::t_d0a6287472300f 1-69
+benchmarks/kernels/benchmark_rocm_gqa_verify.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-214
+rust/proto/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 15,22-24
+recipes/models/vllm-sr/d3-mini.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,24,32,36-37,91,100,104
+rust/src/server/src/grpc/media.rs
+  s_2a168c8fc55564::t_d0a6287472300f 13,35,49,59,89,145-189,358,455,470,482
+.buildkite/amd-disagg/vllm_disagg.sh
+  s_2a168c8fc55564::t_d0a6287472300f 68-86,106,215-223,236,239,320-322,370,372,387-394,406-408,413-414,417,420-422,430,432,441,443,452
+.buildkite/intel_jobs/test-intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 101,214-217,231-235
+.agents/skills/pr-checklist/SKILL.md
+  s_2a168c8fc55564::t_d0a6287472300f 61,65-66,83-84,183-185,187,190-191
+docs/serving/online_serving/token_in_token_out.md
+  s_2a168c8fc55564::t_d0a6287472300f 27,50-53,101,103,148-192
+docs/models/supported_models.md
+  s_2a168c8fc55564::t_d0a6287472300f 22,25,51-53,199,436,463,496,502,511-512,522-524,563,584,591-592,595,611,673-684
+examples/generate/multimodal/vision_language_offline.py
+  s_2a168c8fc55564::t_d0a6287472300f 23,35,1230-1233,1242-1243,1412,1447,1986,2565-2601
+recipes/models/Qwen/Qwen3-VL-4B-Instruct.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 6
+rust/src/engine-core-client/src/protocol/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 41-51
+tests/distributed/test_rocm_aiter_custom_ar.py
+  s_2a168c8fc55564::t_d0a6287472300f 131-137
+rust/src/server/src/middleware/offload.rs
+  s_2a168c8fc55564::t_d0a6287472300f 33,130
+csrc/inkling2/seq_parallel.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-171
+rust/src/llm/src/weight_versions.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-143
+.buildkite/intel_jobs/kernels_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 29-55,104-163
+docs/configuration/conserving_memory.md
+  s_2a168c8fc55564::t_d0a6287472300f 133-147
+recipes/models/zai-org/GLM-5.3.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 421
+recipes/models/zai-org/GLM-4.6V.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 210
+docs/features/speculative_decoding/extract_hidden_states.md
+  s_2a168c8fc55564::t_d0a6287472300f 60-61
+tests/entrypoints/multimodal/openai/chat_completion/test_chat_completion_with_image_embeds.py
+  s_2a168c8fc55564::t_d0a6287472300f 7,10,89-122
+docs/features/nixl_connector_compatibility.md
+  s_2a168c8fc55564::t_d0a6287472300f 82-83,101-105,115-118,121-130
+tests/distributed/test_expert_parallel.py
+  s_2a168c8fc55564::t_d0a6287472300f 30,111
+.buildkite/test_areas/monokernels.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 1-195
+rust/src/chat/src/event.rs
+  s_2a168c8fc55564::t_d0a6287472300f 243
+rust/src/chat/src/error.rs
+  s_2a168c8fc55564::t_d0a6287472300f 47-48,55-62,65-66,142-144,152-153,159-163,167,171-173,198-201,225-259
+tests/entrypoints/openai/chat_completion/test_chat_error.py
+  s_2a168c8fc55564::t_d0a6287472300f 37,75,80
+.buildkite/test_areas/fault_tolerance.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,35
+.buildkite/intel_jobs/attention_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 1-68
+recipes/models/Qwen/Qwen3.5-397B-A17B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,224-250,256,258-260,262-278,324-325,347,355-358
+rust/src/engine-core-client/src/test_utils.rs
+  s_2a168c8fc55564::t_d0a6287472300f 23,25
+rust/src/chat/src/backend/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 7-8,78-80,85-86,103,105-106
+tests/distributed/test_eplb_algo.py
+  s_2a168c8fc55564::t_d0a6287472300f 12,49-50,104-105,127-128,151-152,180-181,206,214-216,231-232,259-260,284-285,301,315,375-376
+tests/entrypoints/multimodal/openai/chat_completion/test_video.py
+  s_2a168c8fc55564::t_d0a6287472300f 515-548
+rust/src/engine-core-client/src/protocol/logprobs/wire.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4-6,28-33,59-72
+recipes/models/Qwen/Qwen3.5-122B-A10B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,151-163,179,181-186,188-192,211-212,214,221-224
+.buildkite/test_areas/spec_decode.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 16,30,33,271-272,319,322,324,339,341,455-456,459,502-503,513,542-545,551,574-577
+docs/features/kv_offloading_usage.md
+  s_2a168c8fc55564::t_d0a6287472300f 58-69,124-125,450,565-571
+vllm/distributed/mooncake_store.py
+  s_2a168c8fc55564::t_5d23d51f5d0f14 20,163-166,168-185,188-208
+rust/src/parser/src/output_grammar.rs
+  s_2a168c8fc55564::t_d0a6287472300f 9,155-157,222-230,269-271,283,348-376,448-481
+tests/config/test_multimodal_config.py
+  s_2a168c8fc55564::t_d0a6287472300f 44-47,676-684
+tests/detokenizer/test_decode_stream_seed.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-290
+csrc/rocm/ops.h
+  s_2a168c8fc55564::t_d0a6287472300f 22-25,51-80
+cmake/external_projects/flashmla.cmake
+  s_2a168c8fc55564::t_d0a6287472300f 22
+.github/workflows/scripts/run_ci_command.py
+  s_2a168c8fc55564::t_d0a6287472300f 59,95-98,100-106,1284,1292-1296,1300-1309,1341-1342,1350-1355,1360-1361
+docs/design/cuda_graphs_multimodal.md
+  s_2a168c8fc55564::t_d0a6287472300f 25,38-46,123,145,157-161
+.buildkite/scripts/publish-release-images.sh
+  s_2a168c8fc55564::t_d0a6287472300f 24-32,63,122,130-131,142,154-155,157-161,172-189,227
+docs/design/plugin_system.md
+  s_2a168c8fc55564::t_d0a6287472300f 109-114,120,160-184
+docs/features/mooncake_connector_usage.md
+  s_2a168c8fc55564::t_d0a6287472300f 70
+csrc/layernorm_kernels.cu
+  s_2a168c8fc55564::t_d0a6287472300f 77-78
+recipes/models/Qwen/Qwen3.5-27B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,100-119,142-143,145,152-155
+recipes/models/Qwen/Qwen3.8-2.4T-A95B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,39-42,249,254
+rust/src/parser/src/utils.rs
+  s_2a168c8fc55564::t_d0a6287472300f 62-65,81-84,92,96,139,186-196,201,204,211-212,493,642-651
+rust/src/shm-object-storage/src/lib.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-22
+tests/compile/test_rotary_embedding_compile.py
+  s_2a168c8fc55564::t_d0a6287472300f 16,71-156
+rust/src/chat/src/renderer/inkling/inkling2/tests.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-395
+recipes/models/Qwen/Qwen2.5-VL-7B-Instruct.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 200
+tests/distributed/test_eplb_fused_moe_layer_dep_nvfp4.py
+  s_2a168c8fc55564::t_d0a6287472300f 32
+rust/src/engine-core-client/src/tests/python_compat.py
+  s_2a168c8fc55564::t_d0a6287472300f 111,503,515,523,554-556,606-608,631-640
+rust/src/server/src/routes/inference/generate/features.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-261
+tests/entrypoints/generate/structured_decisions/test_slot_decision_e2e.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-139
+requirements/xpu.txt
+  s_2a168c8fc55564::t_d0a6287472300f 20,23
+rust/src/cmd/src/cli/logging.rs
+  s_2a168c8fc55564::t_d0a6287472300f 6
+docs/training/layerwise.md
+  s_2a168c8fc55564::t_d0a6287472300f 57-60,65,138-142
+rust/src/metrics/src/scheduler.rs
+  s_2a168c8fc55564::t_d0a6287472300f 128-129,134,299-300,489-502,803-804
+rust/proto/inference.proto
+  s_2a168c8fc55564::t_d0a6287472300f 30,115-117,120,128-146,177
+requirements/test/xpu.in
+  s_2a168c8fc55564::t_d0a6287472300f 5,23,27,37
+.buildkite/test_areas/torch_abi.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 18,20
+rust/src/server/src/routes/openai/chat_completions.rs
+  s_2a168c8fc55564::t_d0a6287472300f 16,19,38-40,55-58,74,76,78-80,82-84,88,102,107,127-128,130-133,148-149,153-155,157-169,654,1266,1271
+tests/distributed/test_packed_tensor.py
+  s_2a168c8fc55564::t_d0a6287472300f 13-19,24,42-43,45-47,51-66,76-78,82-91,122-124,127-143,145-153,156,158-160,163-164,167,169-194,196-202,204-205,213,219,241,288,319-320,376-377,383,417,424-425,428-429,436,438,442-445,458,466-469,472,474,479-481,498-499,504,509-510,512-515,521,546-547,570-571,591-592,604,606,621-623,625,635,648,650-652,654,663,692,705-735,745,755,760-761,765-795,799-868,870-886,888-982
+tests/compile/passes/test_noop_elimination.py
+  s_2a168c8fc55564::t_d0a6287472300f 121-186
+vllm/distributed/kv_transfer/kv_connector/v1/mooncake_store/data.py
+  s_2a168c8fc55564::t_5d23d51f5d0f14 186,204,221,232,247,300,308,333-336,347,399
+docs/getting_started/installation/gpu.cuda.inc.md
+  s_2a168c8fc55564::t_d0a6287472300f 4,31-32,53,56-61,64-66,71-72,154,466,473-478,486,493,495,507,514,516,529-536
+docs/design/hisparse.md
+  s_2a168c8fc55564::t_d0a6287472300f 33-39,51-73,97-98,177-182,189,195
+recipes/models/meta-models/Muse-Spark-Open-816B-A42B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,16,26,90-119,209-226,329-335,337-339,423-444
+rust/src/text/src/lib.rs
+  s_2a168c8fc55564::t_d0a6287472300f 15-16
+recipes/models/Qwen/Qwen3-4B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 155
+rust/src/bench/src/main.rs
+  s_2a168c8fc55564::t_d0a6287472300f 10,49
+benchmarks/kernels/benchmark_mxfp8_tp4.py
+  s_2a168c8fc55564::t_d0a6287472300f 13,35-53,105-108,122-123,144
+rust/src/managed-engine/src/cli.rs
+  s_2a168c8fc55564::t_d0a6287472300f 98,152-154
+csrc/qwen4_exp/hc_up_gate_mix.cu
+  s_2a168c8fc55564::t_d0a6287472300f 102-103,228-229,235-236,323-324,347-349,475
+tests/entrypoints/launchers/api_server/test_api_server_process_manager.py
+  s_2a168c8fc55564::t_d0a6287472300f 518-586,658
+recipes/models/stepfun-ai/Step-3.5-Flash.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 183
+rust/src/llm/src/error.rs
+  s_2a168c8fc55564::t_d0a6287472300f 25-42
+benchmarks/kernels/benchmark_mhc_seam_rocm.py
+  s_2a168c8fc55564::t_d0a6287472300f 1-466
+docs/training/routed_experts.md
+  s_2a168c8fc55564::t_d0a6287472300f 19,21,63-118
+requirements/test/rocm.in
+  s_2a168c8fc55564::t_d0a6287472300f 4,39-40,78-79,112
+rust/src/bench/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 773-779
+docs/serving/online_serving/renderer.md
+  s_2a168c8fc55564::t_d0a6287472300f 169-177,182-291
+.buildkite/test_areas/disaggregated_mooncake.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 94
+csrc/kimi_k3/fused_kda_decode_kernel.cu
+  s_2a168c8fc55564::t_d0a6287472300f 189,256
+.buildkite/scripts/hardware_ci/amd_ci_fast_exit.py
+  s_2a168c8fc55564::t_d0a6287472300f 19-24,31-32,34-36,49-53,91-186
+rust/src/chat/src/multimodal/video.rs
+  s_2a168c8fc55564::t_d0a6287472300f 239,363
+benchmarks/benchmark_prefix_caching.py
+  s_2a168c8fc55564::t_d0a6287472300f 58
+examples/disaggregated/kv_load_failure_recovery_offline/load_recovery_example_connector.py
+  s_2a168c8fc55564::t_d0a6287472300f 149
+docker/Dockerfile.rocm
+  s_2a168c8fc55564::t_d0a6287472300f 11,142-143,152,160,172,195-196,198,327,399,411-421,624-638,650,657-658,664-667
+benchmarks/kernels/benchmark_lora.py
+  s_2a168c8fc55564::t_d0a6287472300f 409,455
+rust/Cargo.toml
+  s_2a168c8fc55564::t_d0a6287472300f 15,53,66-67,79,89,97,142,158,163,172-176
+rust/src/chat/src/backend/hf.rs
+  s_2a168c8fc55564::t_d0a6287472300f 20,71,74-76,104-109,214,222,332,340,342,512,553
+rust/src/shm-object-storage/src/error.rs
+  s_2a168c8fc55564::t_d0a6287472300f 1-19
+benchmarks/attention_benchmarks/batch_spec.py
+  s_2a168c8fc55564::t_d0a6287472300f 35
+.buildkite/scripts/rocm/build.sh
+  s_2a168c8fc55564::t_d0a6287472300f 16-17,47-55,114,133,168-173,247,286,288,290-297,305-320,343-344,440-444,449-453,455-470,473
+.buildkite/test_areas/entrypoints.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 84,86,101-102,105-106
+.buildkite/scripts/ci-otel/ci_otel.sh
+  s_2a168c8fc55564::t_d0a6287472300f 71-74,82-95,106,109-110,200,202
+csrc/gdn/fused_gdn_decode.h
+  s_2a168c8fc55564::t_d0a6287472300f 1-42
+rust/src/chat/src/multimodal/models/muse_spark.rs
+  s_2a168c8fc55564::t_d0a6287472300f 297,300,316,319,323,633,637
+.buildkite/test_areas/attention.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 15,33,35,41-42,56-69,79,97,99,105-106
+.buildkite/test_areas/disaggregated.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,19-20,26,37-38,42,54-55,61,84,97-98,104,116-117,121,133-134,140,151-152,156,168-169,175,186-187,191,203-204,210,221-222,230,232-233,245-248,252,266,270,282,286,298,302,315,319,332,336,351,384,397,401,415,420,436,442,446,477,480,484,501,504,508,525
+docs/serving/online_serving/openai_compatible_server.md
+  s_2a168c8fc55564::t_d0a6287472300f 37-44,134-137,179-182,191-195
+docs/features/umbp_store_connector_usage.md
+  s_2a168c8fc55564::t_d0a6287472300f 133-135
+rust/src/parser/src/unified/hf/content.rs
+  s_2a168c8fc55564::t_d0a6287472300f 9,11,16,18,66-67,149-153,159,161,202-203,205,274-280,284,371,493-496,498-511,554-555
+rust/src/server/src/routes/openai/completions/types.rs
+  s_2a168c8fc55564::t_d0a6287472300f 28-52,69-70,175-177,350-351,373-374,377-399
+docs/features/mooncake_store_connector_usage.md
+  s_2a168c8fc55564::t_d0a6287472300f 114-117,142-145,152-160,172,235-236,301-304,345-362,628-631
+rust/src/bench/src/metrics/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 56-72
+tests/compile/passes/test_rope_kvcache_fusion.py
+  s_2a168c8fc55564::t_d0a6287472300f 46,80-83,112,128,161,233,271,288,296-297,318,347-354,370,420-425,449,503-510
+rust/src/parser/src/unified/hf/transform.rs
+  s_2a168c8fc55564::t_d0a6287472300f 11,14
+rust/src/server/src/routes/openai/chat_completions/convert.rs
+  s_2a168c8fc55564::t_d0a6287472300f 154,500,933,963,1039,1767
+.buildkite/test_areas/quantization.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 5-60,78,80,165-170,172-173,175-178
+tests/entrypoints/launchers/api_server/test_multi_api_servers.py
+  s_2a168c8fc55564::t_d0a6287472300f 5,10-11,20-25,57-74
+rust/src/chat/src/multimodal/expand.rs
+  s_2a168c8fc55564::t_d0a6287472300f 149-150,153-154,653-807
+recipes/models/thinkingmachines/Inkling-2-Small-MXFP8.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 1-146
+rust/src/bench/tests/cli_parity.rs
+  s_2a168c8fc55564::t_d0a6287472300f 39-40
+rust/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 46-47,64,135-136,145-166,210-214
+csrc/rocm/skinny_gemms_int4_api.cu
+  s_2a168c8fc55564::t_d0a6287472300f 33-41
+docs/features/quantization/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 8-9,28,30-32,53-63
+docs/serving/context_parallel_deployment.md
+  s_2a168c8fc55564::t_d0a6287472300f 19-36
+recipes/models/deepseek-ai/DeepSeek-V4-Pro.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 945
+recipes/models/Google/gemma-4-31B-it.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 232,238,384
+requirements/test/rocm.txt
+  s_2a168c8fc55564::t_d0a6287472300f 2,231,1367-1369,1396-1398,2525-2527,2822-2850,3884-3900,3980-4052,4842-4892,5211-5213,5237-5377,5415-5487,5493-5495,5961-6064,6596-6598,7471-7473,7566-7568,7942-7984
+recipes/models/Qwen/Qwen3.6-35B-A3B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 368
+rust/src/parser/src/unified/hf/template.rs
+  s_2a168c8fc55564::t_d0a6287472300f 6-8,13,15-16,21-24,36-37,108,110-131,183,185,203-209,216,221-222,224,235-236,245-250,457-464,466-470,474-498,500-512,515-521,523,525,527-536,538,540-543,548-549,551-701
+rust/src/parser/src/unified/kimi_k3.rs
+  s_2a168c8fc55564::t_d0a6287472300f 37-43,45-48,54,57,61,65,131-137,159-162,185-189,191-204,207,227,229-232,238-257,336-344,346-383,385-393,395-396,398,403-407,411-417,421-431,520,700,720-721,723-743,746-747,749-757,759-765,768-776,778-779,782-785,788-796,799-801,804-807,851,928,930-940,1219,1223-1224,1228-1231,1234-1237,1240-1247,1311-1321,1326-1349
+csrc/fused_qknorm_rope_kernel.cu
+  s_2a168c8fc55564::t_d0a6287472300f 165-166,184-185,187-188,246-247,277-280,292-294,296,389-390,421,423,475,477,507-512,515-516,536-539,546-548
+rust/src/bench/src/benchmark.rs
+  s_2a168c8fc55564::t_d0a6287472300f 16-18,101,110,160,198-199,212,224,261,999-1000,1037,1057,1113-1120,1173,1176,1181,1203,2115,2129-2130,2137,2170-2177,2184
+tests/entrypoints/launchers/test_run_batch.py
+  s_2a168c8fc55564::t_d0a6287472300f 1427-1453
+requirements/kv_connectors_cu12.txt
+  s_2a168c8fc55564::t_d0a6287472300f 2-3
+.github/PULL_REQUEST_TEMPLATE.md
+  s_2a168c8fc55564::t_d0a6287472300f 13
+tests/distributed/test_custom_all_reduce.py
+  s_2a168c8fc55564::t_d0a6287472300f 444-468
+tests/compile/passes/test_qk_norm_rope_fusion.py
+  s_2a168c8fc55564::t_d0a6287472300f 12,51,59,105-108,110,118-119,123,136,140-141,181
+.pre-commit-config.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 59,79,82-111,122,193,206,322-324
+.buildkite/test_areas/models_distributed.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 55
+docker/Dockerfile.rocm_base
+  s_2a168c8fc55564::t_d0a6287472300f 4,11,13,30-31,64-68,80,82,201,206
+docs/features/sleep_mode.md
+  s_2a168c8fc55564::t_d0a6287472300f 170-188
+.buildkite/scripts/xpu/push-nightly-builds-xpu.sh
+  s_2a168c8fc55564::t_d0a6287472300f 21-24
+.buildkite/scripts/ci-otel/ci_otel.py
+  s_2a168c8fc55564::t_d0a6287472300f 25-30,493-510,517,539,543-550
+rust/src/server/src/routes/openai/responses/convert.rs
+  s_2a168c8fc55564::t_d0a6287472300f 25,93,95,129,146,234,463-465,876-928
+requirements/cuda.txt
+  s_2a168c8fc55564::t_d0a6287472300f 11-13,18-20,35
+recipes/models/XiaomiMiMo/MiMo-V2.6-Flash-RL.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,59-64,67,89-93,98-102,120-124,129-133,148-152,249-250,260-264,289-290,352,354
+docs/features/speculative_decoding/dfly.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-48
+rust/src/server/src/routes/lora.rs
+  s_2a168c8fc55564::t_d0a6287472300f 72,76
+docker/keys/ubuntu-toolchain-r.asc
+  s_2a168c8fc55564::t_d0a6287472300f 1-30
+rust/src/server/src/utils/npy.rs
+  s_2a168c8fc55564::t_d0a6287472300f 21
+rust/src/text/src/output/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 33-35,66,75,78,87,101-103,109,117,175,201,268,294,330
+tests/distributed/test_pp_transport.py
+  s_2a168c8fc55564::t_d0a6287472300f 3-6,29,55,58,74-75,83-85,88-91,93-101,103-104,113,126,136-137,140,146,149-155,162,183-184,186,267-279,281-283,310-333
+tests/compile/passes/test_fusion_attn.py
+  s_2a168c8fc55564::t_d0a6287472300f 96
+.buildkite/intel_jobs/rust_frontend_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 81,87-106,111-114,124-126,128-131
+rust/src/server/src/middleware/load.rs
+  s_2a168c8fc55564::t_d0a6287472300f 10,37,59,63-65
+recipes/models/tencent/Hy3.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 186,209
+.buildkite/test_areas/rust_frontend.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 25-26,29,35,38,51-54,56,63,66,90-91,94,98,101,106,120,124,126-129,135,141-143,148,150-153,156,173,177,179-182,196,201,216-248,275,277,298-337,365-369
+.buildkite/scripts/check-ray-compatibility.sh
+  s_2a168c8fc55564::t_d0a6287472300f 164
+examples/rl/rlhf_http_nccl_no_vllm.py
+  s_2a168c8fc55564::t_d0a6287472300f 58-59,152-156,158-172
+docs/features/speculative_decoding/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 13,15,39,45-66,133-140,172-174,181-189,257-259
+rust/src/parser/src/unified/beam.rs
+  s_2a168c8fc55564::t_d0a6287472300f 107-110
+.buildkite/scripts/ci-otel/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 9-11,28-30
+rust/src/tokenizer/src/lib.rs
+  s_2a168c8fc55564::t_d0a6287472300f 37-46
+benchmarks/kernels/benchmark_mxfp4_experts_activation_quant.py
+  s_2a168c8fc55564::t_d0a6287472300f 56
+recipes/models/bharatgenai/Param2-17B-A2.4B-Thinking.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 94
+tests/entrypoints/llm/test_generate.py
+  s_2a168c8fc55564::t_d0a6287472300f 43-50
+.buildkite/intel_jobs/models_language_intel.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 11
+.buildkite/image_build/amd_rocm_cache.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 1-24
+recipes/models/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 46,203,213,226,235
+requirements/rubin-prerelease.txt
+  s_2a168c8fc55564::t_d0a6287472300f 1,3-4,14-15
+docker/build_vllm_ppc64le.sh
+  s_2a168c8fc55564::t_d0a6287472300f 16,113,132,135,433
+recipes/models/moonshotai/Kimi-Linear-48B-A3B-Instruct.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 125,141
+recipes/models/tencent/Hy3-preview.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 171,184
+rust/src/bench/tests/python_serve_flags.txt
+  s_2a168c8fc55564::t_d0a6287472300f 72
+recipes/models/Qwen/Qwen3-Next-80B-A3B-Instruct.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 182
+tests/entrypoints/multimodal/openai/chat_completion/test_vision.py
+  s_2a168c8fc55564::t_d0a6287472300f 539-549
+recipes/models/Qwen/Qwen3.6-27B.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,248,313,503
+tests/distributed/test_pp_cudagraph.py
+  s_2a168c8fc55564::t_d0a6287472300f 8,55-100
+csrc/rocm/skinny_gemms_int4.cuh
+  s_2a168c8fc55564::t_d0a6287472300f 31-34,41-42,45,74-84,250,638,1018-1019,1249-1256,1259-1266,1304
+rust/src/chat/src/renderer/hf/template.rs
+  s_2a168c8fc55564::t_d0a6287472300f 74-75,85-94,408-431
+rust/src/chat/tests/grammar_replay/DeepSeek-V4-Flash.json
+  s_2a168c8fc55564::t_d0a6287472300f 100
+setup.py
+  s_2a168c8fc55564::t_d0a6287472300f 1531-1539,1645-1646,1747-1748,1750
+tests/config/test_config_generation.py
+  s_2a168c8fc55564::t_d0a6287472300f 21,49
+docs/contributing/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 57,292-298,382-385
+tests/distributed/test_sharded_rdt_trainer.py
+  s_2a168c8fc55564::t_d0a6287472300f 18,23,31-34,80,84,420-424,466-550
+docs/training/weight_transfer/sharded_rdt.md
+  s_2a168c8fc55564::t_d0a6287472300f 14,55-72,95,114-115,139-140,154-157
+csrc/attention/dsa/topk/top_k_per_row.cu
+  s_2a168c8fc55564::t_d0a6287472300f 1-943
+rust/src/server/src/routes.rs
+  s_2a168c8fc55564::t_d0a6287472300f 8,33,166-169,174-188,190-192,199-201
+docker/Dockerfile.xpu
+  s_2a168c8fc55564::t_d0a6287472300f 48,92,103-104,122-123,125,216-218,220-221
+docs/features/quantization/kernels.md
+  s_2a168c8fc55564::t_d0a6287472300f 1-81
+tests/distributed/test_pipeline_partition.py
+  s_2a168c8fc55564::t_d0a6287472300f 28-29
+recipes/models/moonshotai/Kimi-K3.1-Pro.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 8,25-26,29,31-32,35,60,63,65-67,70-71,73,90,95-98,142-144,191-196,221-223,255-259,261,265-267,270-271,287,302,304,307-308,318-320,326-327,336-341,350-354,356,359-441,443-449,452-460,464-478,481,484,487,489-497,500-502,505-508,510-515,519,522-529,533-623,625,629-632,635-711,713-738,740-839,842-1014,1016-1026,1029-1050,1052,1054-1074,1078,1081-1084,1155-1926,1930,1980-1988,2010-2011,2018-2020,2039-2041,2046-2052,2054-2058,2091-2094,2101-2104
+recipes/models/vllm-sr/d3.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,24,32,36-37,91,100,104
+rust/src/engine-core-client/src/error.rs
+  s_2a168c8fc55564::t_d0a6287472300f 11,42-43
+docs/models/pooling_models/scoring.md
+  s_2a168c8fc55564::t_d0a6287472300f 48-49,72,78-80,85,92,117,120,498-512
+tests/entrypoints/launchers/test_launch_cli.py
+  s_2a168c8fc55564::t_d0a6287472300f 9,13,21,31-37,47,57-61,338,353-435,596-599,627-629,644,835,861-868,871,874,912-914,930,933,939-1001,1004-1006,1023,1025-1027,1030,1032-1055,1059-1068,1070-1080,1082-1095,1097-1100,1102-1103,1105-1107,1110-1120,1122-1128,1131-1132,1135-1142,1144,1146-1157,1159-1160,1163-1165,1167-1169,1171-1178,1181-1540,1587,1610,1627,1674,1706,1719-1720,1726,1762,1781-1784,1815-1817,1821,1831,1836-1838,1843-1845,1848,1851-1854,1861-1863,1867-1966,1996-1998,2000-2005,2012,2017-2640,2649,2651,2654-2655,2657-2659,2668-2669,2676-2681,2690,2692,2695,2699-2700
+tests/benchmarks/test_endpoint_request_func_timing.py
+  s_2a168c8fc55564::t_d0a6287472300f 79-84,90,92,411-432
+requirements/test/xpu.txt
+  s_2a168c8fc55564::t_d0a6287472300f 2,225,271-323,2227-2229,2544-2572,3000-3151,3660-3732,4064-4119,5047-5049,5146-5148,5938-5940,6369-6380,6724-6726,6829-6832,7145-7187
+.buildkite/test_areas/misc.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 155-177,225,240-241,250-252,267-268,305,307,311-312,328,386,606,615,617,626-627,630,635-646,814,921,933,992,995,1085,1091
+tests/entrypoints/anthropic/test_anthropic_messages_conversion.py
+  s_2a168c8fc55564::t_d0a6287472300f 1649-1711
+docs/features/quantization/inc.md
+  s_2a168c8fc55564::t_d0a6287472300f 81
+rust/src/bench/src/sweep.rs
+  s_2a168c8fc55564::t_d0a6287472300f 6,74-76,138-140,196-199
+recipes/models/moonshotai/Kimi-K2.6.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 301-304
+docs/features/quantization/online.md
+  s_2a168c8fc55564::t_d0a6287472300f 4-7,43,51-58,67,69-81,123-125,153-161,175,179,198-211,233-239,243-292,353,392-408
+rust/src/chat/tests/grammar_replay/DeepSeek-V4.1-Flash.json
+  s_2a168c8fc55564::t_d0a6287472300f 100
+rust/src/engine-core-client/src/protocol/multimodal.rs
+  s_2a168c8fc55564::t_d0a6287472300f 88-102,156-171,184-192,344,351-364
+rust/src/chat/src/renderer/inkling/fixtures/tool_media_output.txt
+  s_2a168c8fc55564::t_d0a6287472300f 1
+rust/src/bench/src/config.rs
+  s_2a168c8fc55564::t_d0a6287472300f 227-235
+rust/src/text/src/backend/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 11,70-82,109,151-153
+recipes/models/tencent/Hy4-flash.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 1-161
+rust/src/chat/src/stream.rs
+  s_2a168c8fc55564::t_d0a6287472300f 152,275,280
+rust/src/server/src/routes/openai/completions.rs
+  s_2a168c8fc55564::t_d0a6287472300f 16,19,28,43-45,53-56,58,64-66,75,77,81,86-93,104,107,117-129,132,134-149,152,155-158,160-177,181-183,185-197,224,357,400,429,437,442-450,482,487-494,771,786,841,873,905,932,1012,1149,1172,1202,1230,1271,1296,1341,1366,1399,1424,1460,1487,1544,1569,1607-1695,1713,1738
+recipes/models/XiaomiMiMo/MiMo-V2.6-Pro-RL.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 7,56-61,64,108-112,205-206,217-220,289,291
+docs/training/weight_transfer/README.md
+  s_2a168c8fc55564::t_d0a6287472300f 30-33
+recipes/models/Google/gemma-4-26B-A4B-it.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 217,344,509,541-543
+rust/src/chat/tests/grammar_replay/DeepSeek-V4-Flash.txt
+  s_2a168c8fc55564::t_d0a6287472300f 4
+rust/src/bench/src/datasets/multi_turn.rs
+  s_2a168c8fc55564::t_d0a6287472300f 146,219,231,278-279,324,485,510,517
+docs/models/pooling_models/embed.md
+  s_2a168c8fc55564::t_d0a6287472300f 45-46
+recipes/models/Qwen/Qwen3-235B-A22B-Instruct-2507.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 130,147,172
+docs/serving/integrations/claude_code.md
+  s_2a168c8fc55564::t_d0a6287472300f 82-83
+docs/mkdocs/javascript/ask_ai_widget.js
+  s_2a168c8fc55564::t_d0a6287472300f 1-15
+recipes/models/dots-studio/dots3-note-prev.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 131,137-139,290-291
+csrc/quantization/machete/generate.py
+  s_2a168c8fc55564::t_d0a6287472300f 251,260,272,280
+requirements/common.txt
+  s_2a168c8fc55564::t_d0a6287472300f 11,32
+rust/src/tracing/src/lib.rs
+  s_2a168c8fc55564::t_d0a6287472300f 6,12,28-29,37-42,119-128,130,132,138,141,153,161-162,167,169-180,208,210,212,215-216,218-221,228,233-243,254,264-268,270
+rust/src/parser/src/unified/hf/mod.rs
+  s_2a168c8fc55564::t_d0a6287472300f 20
+benchmarks/benchmark_hidden_state_extraction.py
+  s_2a168c8fc55564::t_d0a6287472300f 329
+rust/src/server/src/routes/openai/completions/validate.rs
+  s_2a168c8fc55564::t_d0a6287472300f 4-5,40-44
+tests/compile/fullgraph/test_toy_llama.py
+  s_2a168c8fc55564::t_d0a6287472300f 37
+recipes/models/thinkingmachines/Inkling-2-Small.yaml
+  s_2a168c8fc55564::t_d0a6287472300f 1-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "90e4a118b13b468a83ffb785053ed5caefb6a313",
+  "prompts": {},
+  "sessions": {
+    "s_2a168c8fc55564": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a049-c14e-77a3-864e-5f1356bb2bf7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "宽望 <kuanwang@U-7V5V4YJ1-0301.local>"
+    }
+  }
+}
