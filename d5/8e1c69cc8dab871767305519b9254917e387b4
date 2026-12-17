@@ -24,5 +24,9 @@ vllm/distributed/kv_transfer/kv_connector/v1/mooncake_store/worker.py
       },
       "human_author": "宽望 <kuanwang@U-7V5V4YJ1-0301.local>"
     }
+  },
+  "trace_turns": {
+    "t_201a4ec26db3ba": 64,
+    "t_f88a50f567c718": 64
   }
 }
